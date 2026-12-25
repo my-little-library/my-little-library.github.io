@@ -34,6 +34,13 @@ h2{font-size:clamp(28px,3.6vw,42px)}
 p{margin:20px 0 0;max-width:31em;text-wrap:pretty}
 .lead{font-size:clamp(18px,1.7vw,21px)}
 
+/* 앱의 홈에서 건네는 안부와 같은 손글씨 */
+.hand{display:block;width:calc(var(--long)*var(--size,38px));max-width:100%;height:auto;margin-top:26px;fill:currentColor}
+.hello{display:grid;margin-bottom:18px;--size:clamp(36px,3.4vw,46px)}
+.hello .hand{grid-area:1/1;margin:0;visibility:hidden;opacity:0;transition:opacity 1.2s}
+[data-time=morning] .hello .morning,[data-time=day] .hello .day,[data-time=evening] .hello .evening,[data-time=night] .hello .night{visibility:visible;opacity:1}
+.promise .hand{--size:clamp(38px,4vw,52px);margin-top:34px}
+
 .hero{display:grid;grid-template-columns:1.25fr 1fr;gap:48px;align-items:center;padding:24px 0 120px}
 .phone{position:relative;width:min(330px,100%);aspect-ratio:1206/2622;margin:0 auto;border-radius:52px;overflow:hidden;background:#1e252c;box-shadow:0 0 0 9px #14181d,0 34px 60px -18px rgb(20 26 40/.5)}
 .phone::after{content:"";position:absolute;top:1.55%;left:50%;width:31.4%;height:4.3%;transform:translateX(-50%);background:#000;border-radius:99px}

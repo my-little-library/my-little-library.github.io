@@ -45,6 +45,7 @@
 <main>
   <section class="hero">
     <div class="words">
+      <div class="hello">{hello}</div>
       <h1>{headline}</h1>
       <p class="lead">{lead}</p>
       {download}
@@ -66,28 +67,29 @@
 
   <section class="scene">
     <div class="phone"><img src="{root}media/library-{lang}.webp" width="780" height="1696" loading="lazy" alt="{library_alt}"></div>
-    <div class="words"><h2>{library_title}</h2><p>{library_text}</p></div>
+    <div class="words"><h2>{library_title}</h2><p>{library_text}</p>{library_note}</div>
   </section>
 
   <section class="scene turned">
     <div class="film"><div class="phone"><video src="{root}media/film-{lang}.mp4" poster="{root}media/film-{lang}.webp" width="720" height="1566" muted loop playsinline preload="none" aria-label="{film_alt}"></video></div>
       <button type="button" class="play" data-play="{play}" data-pause="{pause}" aria-label="{play}"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="go" d="M8 5v14l11-7z"/><path class="stop" d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg></button></div>
-    <div class="words"><h2>{passage_title}</h2><p>{passage_text}</p></div>
+    <div class="words"><h2>{passage_title}</h2><p>{passage_text}</p>{passage_note}</div>
   </section>
 
   <section class="scene">
     <div class="phone"><img src="{root}media/diary-{lang}.webp" width="780" height="1696" loading="lazy" alt="{diary_alt}"></div>
-    <div class="words"><h2>{diary_title}</h2><p>{diary_text}</p></div>
+    <div class="words"><h2>{diary_title}</h2><p>{diary_text}</p>{diary_note}</div>
   </section>
 
   <section class="scene turned">
     <div class="phone"><img src="{root}media/stationery-{lang}.webp" width="780" height="1696" loading="lazy" alt="{shop_alt}"></div>
-    <div class="words"><h2>{shop_title}</h2><p>{shop_text}</p></div>
+    <div class="words"><h2>{shop_title}</h2><p>{shop_text}</p>{shop_note}</div>
   </section>
 
   <section class="promise">
     <h2>{promise_title}</h2>
     <p>{promise_text}</p>
+    {promise_note}
   </section>
 
   <section class="last" id="download">

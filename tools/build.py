@@ -3,7 +3,7 @@
 소개 글은 이 파일, 처리방침과 약관과 도움말은 texts/, 모양은 tools/parts/ 에서 고친다.
 맨 위의 html, style.css, site.js는 여기서 만들어지니 바로 고치지 않는다.
 글에 빈칸([ ])이 남아 있으면 노랗게 칠하고 알려 준다. --public을 붙이면 빈칸이 있을 때 실패로 끝난다."""
-import html, math, pathlib, re, shutil, sys
+import html, json, math, pathlib, re, shutil, sys
 
 root = pathlib.Path(__file__).resolve().parent.parent
 texts, parts, site = root / "texts", root / "tools" / "parts", root
@@ -53,7 +53,9 @@ TEXT = {
         title="My Little Library · 읽은 책과 하루를 꽂아 두는 서재",
         description="읽은 책과 마음에 남은 구절, 오늘의 일기를 나만의 작은 도서관에 모아 보세요. 계정도 광고도 없는 아이폰 앱.",
         headline="읽은 책과 하루를<br>꽂아 두는 서재",
-        lead="창으로 볕이 드는 방에 책이 한 권씩 쌓여요. 빛은 아침부터 밤까지 천천히 바뀌고, 어느 날은 고양이가 찾아와 책 위에서 잠이 들어요.",
+        lead="다 읽은 책을 책장에 꽂고, 마음에 남은 구절과 오늘의 일기를 함께 남기는 아이폰 앱이에요.",
+        hello=dict(morning="좋은 아침이에요!", day="잠깐 숨 돌릴까요?", evening="저녁은 드셨나요?", night="오늘 하루도 애쓰셨어요"),
+        library_note="오늘은 몇 쪽까지 읽었어요?", passage_note="오래 기억하고 싶은 한 줄", diary_note="오늘은 어떤 하루였나요?", shop_note="오늘은 뭐 고를까요?", promise_note="한 달에 한 권이어도 괜찮아요",
         soon="App Store에서 곧 만나요", get="App Store에서 받기",
         times_label="지금 방의 볕", morning="아침", day="한낮", evening="저녁", night="밤",
         home_alt="앱의 홈 화면. 볕이 드는 책상 위에 『하늘과 바람과 별과 시』가 놓여 있다",
@@ -66,7 +68,7 @@ TEXT = {
         shop_title="기록한 날마다 하나씩", shop_text="스티커와 종이, 책갈피와 선반 소품을 문구점에서 골라 와요. 일기와 책 표지를 꾸미고 서재에 놓아요.",
         shop_alt="문구점 화면. 도토리, 귤, 고슴도치 같은 스티커와 종이가 놓여 있다",
         promise_title="계정이 없어요. 광고도 없어요.<br>기록은 내 아이폰 안에 있어요.",
-        promise_text="백업도 내가 고른 자리에만 두고, 앱이 밖으로 보내는 것은 책을 찾을 때 쓰는 책 번호뿐이에요. 연속 기록도 순위도 없으니, 한 달에 한 권이어도 괜찮아요.",
+        promise_text="백업도 내가 고른 자리에만 두고, 앱이 밖으로 보내는 것은 책을 찾을 때 쓰는 책 번호뿐이에요. 연속 기록도 순위도 없어요.",
         last_title="한 권부터 꽂아 볼까요?", requires="iPhone, iOS 17 이상. 한국어와 영어.",
         privacy="개인정보 처리방침", terms="이용약관", support="도움말과 문의"),
     "en": dict(
@@ -74,7 +76,9 @@ TEXT = {
         title="My Little Library · Your books and days, kept",
         description="Keep the books you read, the lines you loved and a few words about today. An iPhone app with no account and no ads.",
         headline="Your books<br>and days, kept",
-        lead="Books pile up in a sunlit room. The light shifts from morning to night, and one day a cat may come and fall asleep on top of them.",
+        lead="An iPhone app that shelves the books you finish, and keeps the lines you loved with a few words about today.",
+        hello=dict(morning="Good morning!", day="Shall we take a breather?", evening="Have you had dinner?", night="You did well today"),
+        library_note="How far did you get today?", passage_note="A line worth keeping", diary_note="How was your day?", shop_note="What will you pick today?", promise_note="One book a month is plenty",
         soon="Coming soon to the App Store", get="Get it on the App Store",
         times_label="Light in the room", morning="Morning", day="Midday", evening="Evening", night="Night",
         home_alt="The Home screen, with a copy of Walden on a sunlit desk",
@@ -87,10 +91,19 @@ TEXT = {
         shop_title="One small thing for each day you write", shop_text="Pick stickers, paper, bookmarks and shelf pieces at the stationery shop, then use them in your diary, on book covers and around your library.",
         shop_alt="The Stationery screen, with stickers of acorns, oranges and hedgehogs",
         promise_title="No account. No ads.<br>Your records stay on your iPhone.",
-        promise_text="Backups go only where you choose, and the only thing the app sends out is a book’s ISBN, when you look it up. There are no streaks and no rankings. One book a month is plenty.",
+        promise_text="Backups go only where you choose, and the only thing the app sends out is a book’s ISBN, when you look it up. There are no streaks and no rankings.",
         last_title="Start with one book", requires="iPhone, iOS 17 or later. English and Korean.",
         privacy="Privacy Policy", terms="Terms of Use", support="Help & Support"),
 }
+
+
+HAND = json.loads((parts / "hand.json").read_text())
+
+
+def hand(words, extra=""):
+    """앱의 안부와 같은 손글씨 한 줄. 새 문장은 tools/hand.swift로 먼저 옮긴다."""
+    line = HAND[words]
+    return f'<svg class="hand{extra}" viewBox="0 0 {line["width"]} {line["height"]}" style="--long:{line["width"] / 100}" role="img" aria-label="{html.escape(words)}"><path d="{line["path"]}"/></svg>'
 
 
 def fill(template, values):
@@ -101,7 +114,9 @@ for lang, text in TEXT.items():
     download = f'<a class="get" href="{APP_STORE}">{text["get"]}</a>' if APP_STORE else f'<span class="get">{text["soon"]}</span>'
     number = re.search(r"id(\d+)", APP_STORE)
     banner = f'<meta name="apple-itunes-app" content="app-id={number[1]}">\n' if number else ""
-    page = fill((parts / "index.html").read_text(), text | dict(lang=lang, base=BASE, logo=LOGO, download=download, banner=banner))
+    notes = {key: hand(value) for key, value in text.items() if key.endswith("_note")}
+    notes["hello"] = "".join(hand(words, f" {time}") for time, words in text["hello"].items())
+    page = fill((parts / "index.html").read_text(), text | notes | dict(lang=lang, base=BASE, logo=LOGO, download=download, banner=banner))
     (site / text["path"] / "index.html").write_text(page)
 
 shutil.copy(parts / "site.js", site)

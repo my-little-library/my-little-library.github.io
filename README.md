@@ -67,6 +67,7 @@
 - 정적 HTML · CSS만 써요. 영어판 소개는 `en/` 아래에 있어요.
 - 내 컴퓨터에서 보기: `python3 -m http.server 8765` 뒤 `http://localhost:8765`
 - 고치는 곳: 소개 글은 `tools/build.py`, 모양은 `tools/parts/`, 처리방침 · 약관 · 도움말은 `texts/`
+- 손글씨 한 줄은 `tools/hand.swift`로 그림(SVG)으로 옮겨 `tools/parts/hand.json`에 둬요. 글꼴은 나눔손글씨 펜(SIL Open Font License 1.1)이에요.
 - 고친 뒤 만들기: `python3 tools/build.py`. 맨 위의 HTML과 CSS는 여기서 만들어지니 바로 고치지 않아요.
 
 </details>
