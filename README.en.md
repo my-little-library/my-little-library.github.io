@@ -51,10 +51,6 @@ Take a few days off and nothing scolds you. Your book is right where you left it
   <img src="media/home-night-en.webp" width="180" alt="Home at night">
 </p>
 
-## Your records stay on your iPhone
-
-No account, no ads. The only thing the app sends out is a book number (ISBN), when you look up a book.
-
 ---
 
 ## Copyright

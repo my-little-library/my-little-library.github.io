@@ -39,7 +39,6 @@ p{margin:20px 0 0;max-width:31em;text-wrap:pretty}
 .hello{display:grid;margin-bottom:18px;--size:clamp(36px,3.4vw,46px)}
 .hello .hand{grid-area:1/1;margin:0;visibility:hidden;opacity:0;transition:opacity 1.2s}
 [data-time=morning] .hello .morning,[data-time=day] .hello .day,[data-time=evening] .hello .evening,[data-time=night] .hello .night{visibility:visible;opacity:1}
-.promise .hand{--size:clamp(38px,4vw,52px);margin-top:34px}
 
 .hero{display:grid;grid-template-columns:1.25fr 1fr;gap:48px;align-items:center;padding:24px 0 120px}
 .phone{position:relative;width:min(330px,100%);aspect-ratio:1206/2622;margin:0 auto;border-radius:52px;overflow:hidden;background:#1e252c;box-shadow:0 0 0 9px #14181d,0 34px 60px -18px rgb(20 26 40/.5)}
@@ -69,9 +68,8 @@ a.get:hover{opacity:.88}
 .play .stop,.playing .play .go{display:none}
 .playing .play .stop{display:inline}
 
-.promise{padding:130px 0 60px}
-.promise h2{font-size:clamp(30px,5vw,56px);line-height:1.35}
-.last{padding:110px 0 150px}
+.last{padding:120px 0 150px}
+.last .hand{margin-top:18px}
 .small{font-size:16px;margin-top:16px}
 footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 32px;padding:24px 0 44px;font-size:16px;border-top:1px solid color-mix(in srgb,currentColor 30%,transparent)}
 footer p{margin:0;line-height:44px}
@@ -89,7 +87,6 @@ footer nav a:hover{text-decoration:underline}
   .scene .words{order:-1}
   .scene.turned>:first-child{order:0}
   .window{transform:translateX(-46%) skewX(calc(var(--lean)*.6)) rotate(-3deg)}
-  .promise{padding:80px 0 30px}
   .last{padding:70px 0 90px}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
