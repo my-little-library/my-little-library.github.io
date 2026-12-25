@@ -1,0 +1,60 @@
+# 개인정보 처리방침
+
+## 한국어
+
+**My Little Library 개인정보 처리방침**
+시행일: [날짜] · 만든 이: [이름 또는 상호] · 문의: [이메일]
+
+**모으지 않아요.** My Little Library는 회원가입이 없고, 책, 구절, 일기, 사진, 이용 기록을 모으거나 받아 보지 않습니다. 광고와 분석 도구도 넣지 않았습니다.
+
+**기록은 아이폰 안에 있어요.** 남긴 기록은 앱의 저장 공간에 저장되며, 직접 내보내거나 백업하지 않는 한 앱 밖으로 나가지 않습니다. 아이폰의 iCloud 백업을 켰다면 Apple의 백업에 함께 담길 수 있습니다. 앱에서 내보낸 백업 파일과, 자동 백업을 켰을 때 만드는 파일은 직접 고른 곳에 저장되며 암호화되지 않습니다. 자동 백업은 켤 때 한 번, 그 뒤로는 일주일이 지나 앱을 열 때 만들고 최근 세 번의 파일만 둡니다. 자동 백업을 끄면 그때까지 만든 파일은 지우지 않고 그대로 둡니다. 백업에는 사진과 아직 열리지 않은 쪽지도 들어갑니다. iCloud Drive 같은 곳을 고르면 그 서비스의 방침을 따릅니다.
+
+**책을 찾을 때만 책 번호를 보내요.** 바코드를 비추거나 책 번호를 적고 `찾기`를 누르면 책 번호(ISBN)를 국립중앙도서관과 Open Library(Internet Archive)에 보내 책 정보와 표지를 가져옵니다. `구매처 보기`를 누르면 브라우저에서 알라딘이 열리고 책 번호가 전해집니다. 인터넷 연결의 특성상 접속한 곳에서 IP 주소를 볼 수 있으며, 이는 각 서비스의 방침을 따릅니다. 이름, 일기, 구절, 사진은 보내지 않습니다.
+
+**권한은 그 기능을 쓸 때만 물어요.**
+- 카메라: 바코드, 표지, 구절을 찍을 때
+- 마이크와 음성 인식: 말로 일기를 남길 때. 아이폰 안에서만 글로 옮기고 소리는 저장하지 않습니다.
+- 사진 추가: 카드 그림과 꾸민 일기를 사진 앱에 담을 때
+- Face ID: 앱 잠금을 켰을 때. 아이폰에 암호가 없으면 확인할 방법이 없어 잠기지 않습니다.
+- 알림: 고른 알림과 쪽지가 열리는 날을 알릴 때. 알림을 허락하면 쪽지 알림은 켜진 채로 시작하며, 설정에서 끌 수 있습니다.
+
+**지우기.** 기록은 앱에서 언제든 지울 수 있고, 앱을 지우면 함께 사라집니다. 내보낸 파일과 자동 백업 파일, 사진 앱에 담거나 다른 앱으로 나눈 그림은 직접 지워야 합니다.
+
+**보관 기간과 제3자 제공.** 만든 이가 가진 개인정보가 없으므로 따로 보관하거나, 다른 곳에 제공하거나, 처리를 맡기는 정보가 없습니다. Open Library는 미국에 있는 서비스라 책 번호와 접속 정보(IP 주소)가 미국으로 전해질 수 있습니다. 원하지 않으면 책 정보를 직접 적어 넣을 수 있고, 그때는 아무것도 보내지 않습니다.
+
+**문의를 보내면.** 이메일로 문의하면 답하는 데 필요한 이메일 주소와 적어 주신 내용만 쓰고, 문의가 끝난 뒤 [1년] 안에 지웁니다.
+
+**어린이.** 나이를 묻지 않으며, 어린이의 정보를 포함해 누구의 개인정보도 모으지 않습니다.
+
+**권리와 책임자.** 개인정보에 관해 알고 싶은 것, 고치거나 지우고 싶은 것이 있으면 연락해 주세요. 개인정보 보호책임자: [이름], [이메일]. 다툼이 있으면 개인정보침해신고센터(국번 없이 118, privacy.kisa.or.kr)나 개인정보분쟁조정위원회(1833-6972, kopico.go.kr)에 도움을 구할 수 있습니다.
+
+**바뀌는 것이 있으면** 이 글을 고치고 시행일을 새로 적습니다.
+
+© 2027 [이름 또는 상호]
+
+## English
+
+**My Little Library Privacy Policy**
+Effective: [date] · Developer: [name] · Contact: [email]
+
+**We don't collect your data.** There is no account. Your books, quotes, diary, photos and usage never reach us, and the app contains no ads or analytics.
+
+**Your records stay on your iPhone.** They are stored in the app and leave it only when you export or back them up. If iCloud Backup is on, Apple may include them in your device backup. Backup files you export, and the files made when Automatic backup is on, are saved where you choose and are not encrypted. Automatic backup runs once when you turn it on, then when you open the app after a week has passed, and keeps the last three files. If you turn it off, files already made stay where they are. Backups include photos and letters that have not opened yet. If you choose a service such as iCloud Drive, its own policy applies.
+
+**Only a book number is sent, and only to look up a book.** When you scan a barcode, or type an ISBN and tap Find, the ISBN is sent to the National Library of Korea and Open Library (Internet Archive) to fetch the book details and cover. Tapping the bookstore link opens Aladin in your browser with the ISBN. As with any connection, those services can see your IP address and handle it under their own policies. Your name, diary, quotes and photos are never sent.
+
+**Permissions are requested only when needed.** Camera: barcodes, covers and passages. Microphone and speech recognition: spoken diary entries, transcribed on your iPhone; audio is not saved. Add to Photos: saving cards and decorated diary pages. Face ID: app lock, which cannot lock if your iPhone has no passcode. Notifications: the reminders you turn on, and the day a letter opens. Letter notices start on once you allow notifications, and you can turn them off in Settings.
+
+**Deleting.** You can delete records in the app at any time. Deleting the app deletes them all, except files you exported or backed up and images you saved to Photos or shared.
+
+**Retention and sharing.** We hold no personal data, so there is nothing to retain, share or outsource. Open Library is based in the United States, so the ISBN and your IP address may be sent there. You can type in book details yourself instead, and nothing is sent.
+
+**If you contact us.** We use your email address and message only to reply, and delete them within [1 year] after your question is resolved.
+
+**Children.** We do not ask for age and do not collect personal data from anyone, including children.
+
+**Your rights.** For any privacy question or request, contact [name] at [email].
+
+**Changes** will be posted here with a new effective date.
+
+© 2027 [name]

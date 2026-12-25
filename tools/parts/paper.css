@@ -1,0 +1,13 @@
+
+/* 처리방침, 약관, 지원 페이지: 볕 없이 조용한 종이 */
+.paper{--ink:#1e252c;background:#eef2f5;font-size:17px;line-height:1.8}
+.paper header,.paper main{width:min(660px,100% - 48px)}
+.paper main{padding-bottom:110px}
+.paper h1{font-size:clamp(26px,4vw,34px);line-height:1.35;margin-top:32px}
+.paper section+section{margin-top:80px;padding-top:44px;border-top:1px solid #cbd4dc}
+.paper p{max-width:none;text-wrap:wrap}
+.paper ul{margin:8px 0 0;padding-left:20px}
+.paper nav{display:flex;gap:24px;font-size:16px}
+.paper nav a{line-height:44px}
+.paper mark{background:#ffe58a;color:#1e252c}
+@media(prefers-color-scheme:dark){.paper{--ink:#f3e8d6;background:#1d232b}.paper section+section{border-color:#3b4550}}

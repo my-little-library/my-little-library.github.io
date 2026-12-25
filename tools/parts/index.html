@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="{lang}" data-time="day">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>{title}</title>
+<meta name="description" content="{description}">
+<meta name="theme-color" content="#c3cad1">
+<link rel="canonical" href="{base}/{path}">
+<link rel="alternate" hreflang="ko" href="{base}/">
+<link rel="alternate" hreflang="en" href="{base}/en/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{title}">
+<meta property="og:description" content="{description}">
+<meta property="og:url" content="{base}/{path}">
+<meta property="og:image" content="{base}/media/share.png">
+<meta name="twitter:card" content="summary_large_image">
+{banner}<link rel="icon" href="{root}media/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{root}media/icon-180.png">
+<link rel="stylesheet" href="{root}style.css">
+<script>
+// 앱처럼 지금 시각의 볕으로 연다
+(function (h) {
+  document.documentElement.dataset.time = h >= 5 && h < 11 ? "morning" : h >= 11 && h < 17 ? "day" : h >= 17 && h < 20 ? "evening" : "night";
+})(new Date().getHours());
+</script>
+</head>
+<body>
+<div class="room" aria-hidden="true">
+  <div class="window"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <svg class="branch" viewBox="0 0 600 420"><g fill="currentColor">
+    <path d="M600 60Q400 96 200 210T10 330l-2-5Q110 262 200 200 400 84 600 48z"/>
+    <ellipse cx="470" cy="150" rx="66" ry="17" transform="rotate(38 470 150)"/><ellipse cx="400" cy="58" rx="62" ry="16" transform="rotate(12 400 58)"/>
+    <ellipse cx="350" cy="196" rx="62" ry="16" transform="rotate(52 350 196)"/><ellipse cx="286" cy="112" rx="60" ry="15" transform="rotate(8 286 112)"/>
+    <ellipse cx="236" cy="262" rx="58" ry="15" transform="rotate(56 236 262)"/><ellipse cx="170" cy="180" rx="56" ry="14" transform="rotate(2 170 180)"/>
+    <ellipse cx="120" cy="326" rx="50" ry="13" transform="rotate(48 120 326)"/><ellipse cx="66" cy="262" rx="48" ry="12" transform="rotate(-6 66 262)"/>
+  </g></svg>
+</div>
+
+<header>
+  <a class="logo" href="{root}{path}" aria-label="My Little Library">{logo}</a>
+  <a class="tongue" href="{other_href}" lang="{other_lang}">{other_name}</a>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="words">
+      <h1>{headline}</h1>
+      <p class="lead">{lead}</p>
+      {download}
+      <fieldset class="times">
+        <legend>{times_label}</legend>
+        <label><input type="radio" name="time" value="morning"><span>{morning}</span></label>
+        <label><input type="radio" name="time" value="day" checked><span>{day}</span></label>
+        <label><input type="radio" name="time" value="evening"><span>{evening}</span></label>
+        <label><input type="radio" name="time" value="night"><span>{night}</span></label>
+      </fieldset>
+    </div>
+    <div class="phone hours" role="img" aria-label="{home_alt}">
+      <img class="morning" src="{root}media/home-morning-{lang}.webp" width="780" height="1696" alt="">
+      <img class="day" src="{root}media/home-day-{lang}.webp" width="780" height="1696" alt="">
+      <img class="evening" src="{root}media/home-evening-{lang}.webp" width="780" height="1696" alt="">
+      <img class="night" src="{root}media/home-night-{lang}.webp" width="780" height="1696" alt="">
+    </div>
+  </section>
+
+  <section class="scene">
+    <div class="phone"><img src="{root}media/library-{lang}.webp" width="780" height="1696" loading="lazy" alt="{library_alt}"></div>
+    <div class="words"><h2>{library_title}</h2><p>{library_text}</p></div>
+  </section>
+
+  <section class="scene turned">
+    <div class="film"><div class="phone"><video src="{root}media/film-{lang}.mp4" poster="{root}media/film-{lang}.webp" width="720" height="1566" muted loop playsinline preload="none" aria-label="{film_alt}"></video></div>
+      <button type="button" class="play" data-play="{play}" data-pause="{pause}" aria-label="{play}"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="go" d="M8 5v14l11-7z"/><path class="stop" d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg></button></div>
+    <div class="words"><h2>{passage_title}</h2><p>{passage_text}</p></div>
+  </section>
+
+  <section class="scene">
+    <div class="phone"><img src="{root}media/diary-{lang}.webp" width="780" height="1696" loading="lazy" alt="{diary_alt}"></div>
+    <div class="words"><h2>{diary_title}</h2><p>{diary_text}</p></div>
+  </section>
+
+  <section class="scene turned">
+    <div class="phone"><img src="{root}media/stationery-{lang}.webp" width="780" height="1696" loading="lazy" alt="{shop_alt}"></div>
+    <div class="words"><h2>{shop_title}</h2><p>{shop_text}</p></div>
+  </section>
+
+  <section class="promise">
+    <h2>{promise_title}</h2>
+    <p>{promise_text}</p>
+  </section>
+
+  <section class="last" id="download">
+    <h2>{last_title}</h2>
+    {download}
+    <p class="small">{requires}</p>
+  </section>
+</main>
+
+<footer>
+  <nav><a href="{root}privacy.html#{lang}">{privacy}</a><a href="{root}terms.html#{lang}">{terms}</a><a href="{root}support.html#{lang}">{support}</a></nav>
+  <p>© 2027 My Little Library</p>
+</footer>
+<script src="{root}site.js" defer></script>
+</body>
+</html>

@@ -66,7 +66,8 @@
 
 - 정적 HTML · CSS만 써요. 영어판 소개는 `en/` 아래에 있어요.
 - 내 컴퓨터에서 보기: `python3 -m http.server 8765` 뒤 `http://localhost:8765`
-- 이 안의 파일은 앱 저장소의 `tools/make_site.py`가 만들어요. 여기서 바로 고치면 다음에 올릴 때 덮어써요.
+- 고치는 곳: 소개 글은 `tools/build.py`, 모양은 `tools/parts/`, 처리방침 · 약관 · 도움말은 `texts/`
+- 고친 뒤 만들기: `python3 tools/build.py`. 맨 위의 HTML과 CSS는 여기서 만들어지니 바로 고치지 않아요.
 
 </details>
 
