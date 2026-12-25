@@ -35,7 +35,7 @@
 ## English
 
 **My Little Library Privacy Policy**
-Effective: January 1, 2027 · Developer: LEE SE MIN · Contact: mylittlelibrary.support@gmail.com
+Effective: January 1, 2027 · Developer: Semin Lee · Contact: mylittlelibrary.support@gmail.com
 
 **We don't collect your data.** There is no account. Your books, quotes, diary, photos and usage never reach us, and the app contains no ads or analytics.
 
@@ -53,8 +53,8 @@ Effective: January 1, 2027 · Developer: LEE SE MIN · Contact: mylittlelibrary.
 
 **Children.** We do not ask for age and do not collect personal data from anyone, including children.
 
-**Your rights.** For any privacy question or request, contact LEE SE MIN at mylittlelibrary.support@gmail.com.
+**Your rights.** For any privacy question or request, contact Semin Lee at mylittlelibrary.support@gmail.com.
 
 **Changes** will be posted here with a new effective date.
 
-© 2027 LEE SE MIN
+© 2027 Semin Lee

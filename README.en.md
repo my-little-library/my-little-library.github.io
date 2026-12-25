@@ -59,4 +59,4 @@ No account, no ads. The only thing the app sends out is a book number (ISBN), wh
 
 ## Copyright
 
-© 2027 LEE SE MIN. All rights reserved. This repository holds the website only, not the app's code.
+© 2027 Semin Lee. All rights reserved. This repository holds the website only, not the app's code.

@@ -20,7 +20,7 @@
 ## English
 
 **My Little Library Help & Support**
-Contact: mylittlelibrary.support@gmail.com · Developer: LEE SE MIN
+Contact: mylittlelibrary.support@gmail.com · Developer: Semin Lee
 
 Questions, problems and ideas are all welcome by email. It helps if you include your iPhone model, iOS version and app version (Settings, then About).
 

@@ -34,9 +34,9 @@
 ## English
 
 **My Little Library Terms of Use**
-Effective: January 1, 2027 · Developer: LEE SE MIN · Contact: mylittlelibrary.support@gmail.com
+Effective: January 1, 2027 · Developer: Semin Lee · Contact: mylittlelibrary.support@gmail.com
 
-**1. About these terms.** These terms cover your use of My Little Library (the "app"), an iPhone app provided by LEE SE MIN (the "developer"). Anything not covered here follows Apple's Standard End User License Agreement and the laws of the Republic of Korea. If the two differ, Apple's agreement prevails in matters involving Apple.
+**1. About these terms.** These terms cover your use of My Little Library (the "app"), an iPhone app provided by Semin Lee (the "developer"). Anything not covered here follows Apple's Standard End User License Agreement and the laws of the Republic of Korea. If the two differ, Apple's agreement prevails in matters involving Apple.
 
 **2. Your license.** You may use the app on your own Apple devices, for personal and non-commercial purposes. The license cannot be transferred. Except where the law allows it, you may not copy and distribute the app, or modify and redistribute it.
 
@@ -60,4 +60,4 @@ Effective: January 1, 2027 · Developer: LEE SE MIN · Contact: mylittlelibrary.
 
 **12. Governing law.** These terms are governed by the laws of the Republic of Korea, and disputes go to the courts determined under its Civil Procedure Act. Consumers living elsewhere keep the protections of their local law.
 
-© 2027 LEE SE MIN
+© 2027 Semin Lee
