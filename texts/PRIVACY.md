@@ -3,7 +3,7 @@
 ## 한국어
 
 **My Little Library 개인정보 처리방침**
-시행일: [날짜] · 만든 이: [이름 또는 상호] · 문의: [이메일]
+시행일: [날짜] · 만든 이: [이름 또는 상호] · 문의: mylittlelibrary.support@gmail.com
 
 **모으지 않아요.** My Little Library는 회원가입이 없고, 책, 구절, 일기, 사진, 이용 기록을 모으거나 받아 보지 않습니다. 광고와 분석 도구도 넣지 않았습니다.
 
@@ -26,7 +26,7 @@
 
 **어린이.** 나이를 묻지 않으며, 어린이의 정보를 포함해 누구의 개인정보도 모으지 않습니다.
 
-**권리와 책임자.** 개인정보에 관해 알고 싶은 것, 고치거나 지우고 싶은 것이 있으면 연락해 주세요. 개인정보 보호책임자: [이름], [이메일]. 다툼이 있으면 개인정보침해신고센터(국번 없이 118, privacy.kisa.or.kr)나 개인정보분쟁조정위원회(1833-6972, kopico.go.kr)에 도움을 구할 수 있습니다.
+**권리와 책임자.** 개인정보에 관해 알고 싶은 것, 고치거나 지우고 싶은 것이 있으면 연락해 주세요. 개인정보 보호책임자: [이름], mylittlelibrary.support@gmail.com. 다툼이 있으면 개인정보침해신고센터(국번 없이 118, privacy.kisa.or.kr)나 개인정보분쟁조정위원회(1833-6972, kopico.go.kr)에 도움을 구할 수 있습니다.
 
 **바뀌는 것이 있으면** 이 글을 고치고 시행일을 새로 적습니다.
 
@@ -35,7 +35,7 @@
 ## English
 
 **My Little Library Privacy Policy**
-Effective: [date] · Developer: [name] · Contact: [email]
+Effective: [date] · Developer: [name] · Contact: mylittlelibrary.support@gmail.com
 
 **We don't collect your data.** There is no account. Your books, quotes, diary, photos and usage never reach us, and the app contains no ads or analytics.
 
@@ -53,7 +53,7 @@ Effective: [date] · Developer: [name] · Contact: [email]
 
 **Children.** We do not ask for age and do not collect personal data from anyone, including children.
 
-**Your rights.** For any privacy question or request, contact [name] at [email].
+**Your rights.** For any privacy question or request, contact [name] at mylittlelibrary.support@gmail.com.
 
 **Changes** will be posted here with a new effective date.
 
