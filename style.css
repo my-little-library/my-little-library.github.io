@@ -1,0 +1,101 @@
+/* 색은 docs/IDENTITY.md와 앱의 시각별 볕에서 가져왔다 */
+:root{--wall:#bcc5ce;--light:#fbf5e6;--ink:#1e252c;--lean:8deg;--leaf:.2;--glow:.95;--button:#1e252c;--on-button:#fff}
+[data-time=morning]{--wall:#adb6d0;--light:#e8dcc0;--lean:-26deg;--leaf:.2}
+[data-time=evening]{--wall:#a792a1;--light:#e3b078;--lean:30deg;--leaf:.16;--glow:.9}
+[data-time=night]{--wall:#34323c;--light:#8a6647;--ink:#f3e8d6;--lean:-30deg;--leaf:.14;--glow:.24;--button:#f3e8d6;--on-button:#1e252c}
+
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--wall);color:var(--ink);font:18px/1.7 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:break-word;transition:background 1.2s,color .6s;overflow-x:hidden}
+a{color:inherit;text-underline-offset:.25em;text-decoration-thickness:1px}
+:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+
+/* 창으로 드는 볕. 글을 읽어 내려가도 방은 그대로 있다 */
+.room{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.window{position:absolute;left:50%;top:-14%;width:max(68vw,560px);height:125%;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(3,1fr);gap:26px;transform:translateX(-38%) skewX(var(--lean)) rotate(-3deg);filter:blur(7px);opacity:var(--glow);transition:transform 1.6s cubic-bezier(.3,.1,.2,1),opacity 1.2s}
+.window i{background:var(--light);transition:background 1.2s}
+/* 밤에는 햇빛 대신 무드등이 한곳에서 번진다 */
+.room::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 46% 58% at 72% 52%,#d79a62,transparent);opacity:0;transition:opacity 1.2s}
+[data-time=night] .room::after{opacity:.4}
+[data-time=night] .window{filter:blur(18px)}
+.branch{position:absolute;right:-4%;bottom:4%;width:max(46vw,420px);color:#2b3a5c;opacity:var(--leaf);filter:blur(5px);transform-origin:100% 20%;animation:sway 9s ease-in-out infinite alternate}
+@keyframes sway{from{transform:rotate(-1.2deg)}to{transform:rotate(1.6deg)}}
+
+header,main,footer{width:min(1080px,100% - 48px);margin:0 auto}
+header{display:flex;justify-content:space-between;align-items:center;padding:28px 0}
+.logo svg{display:block;width:66px;height:auto}
+.logo,.tongue{display:inline-flex;align-items:center;min-height:44px}
+.tongue{font-size:16px;text-decoration:none}
+.tongue:hover{text-decoration:underline}
+
+h1,h2{margin:0;letter-spacing:-.025em;line-height:1.22;font-weight:700;text-wrap:balance}
+h1{font-size:clamp(38px,6vw,72px)}
+h2{font-size:clamp(28px,3.6vw,42px)}
+p{margin:20px 0 0;max-width:31em;text-wrap:pretty}
+.lead{font-size:clamp(18px,1.7vw,21px)}
+
+.hero{display:grid;grid-template-columns:1.25fr 1fr;gap:48px;align-items:center;padding:24px 0 120px}
+.phone{position:relative;width:min(330px,100%);aspect-ratio:1206/2622;margin:0 auto;border-radius:52px;overflow:hidden;background:#1e252c;box-shadow:0 0 0 9px #14181d,0 34px 60px -18px rgb(20 26 40/.5)}
+.phone::after{content:"";position:absolute;top:1.55%;left:50%;width:31.4%;height:4.3%;transform:translateX(-50%);background:#000;border-radius:99px}
+.phone img,.phone video{display:block;width:100%;height:100%;object-fit:cover}
+.hours img{position:absolute;inset:0;opacity:0;transition:opacity 1.2s}
+[data-time=morning] .hours .morning,[data-time=day] .hours .day,[data-time=evening] .hours .evening,[data-time=night] .hours .night{opacity:1}
+
+.get{display:inline-block;margin-top:32px;padding:14px 24px;border-radius:12px;background:var(--button);color:var(--on-button);font-weight:600;font-size:17px;line-height:1.5;text-decoration:none;transition:background .6s,color .6s}
+span.get{background:none;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}
+a.get:hover{opacity:.88}
+
+.times{display:flex;flex-wrap:wrap;gap:0 22px;margin:56px 0 0;padding:0;border:0}
+.times legend{padding:0;font-size:16px}
+.times label{position:relative;cursor:pointer}
+.times input{position:absolute;inset:0;margin:0;width:100%;height:100%;opacity:0;cursor:pointer}
+.times span{display:flex;align-items:center;min-height:44px;font-size:19px;border-bottom:2px solid transparent}
+.times input:checked+span{font-weight:700;border-color:currentColor}
+.times input:focus-visible+span{outline:2px solid currentColor;outline-offset:3px}
+
+.scene{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(40px,8vw,110px);align-items:center;padding:72px 0}
+.scene.turned{grid-template-columns:1.1fr 1fr}
+.scene.turned>:first-child{order:2}
+.scene .phone{width:min(300px,100%);border-radius:47px}
+.play{width:48px;height:48px;margin:22px auto 0;padding:0;border:0;background:none;color:inherit;cursor:pointer;display:grid;place-items:center}
+.play svg{width:24px;fill:currentColor}
+.play .stop,.playing .play .go{display:none}
+.playing .play .stop{display:inline}
+
+.promise{padding:130px 0 60px}
+.promise h2{font-size:clamp(30px,5vw,56px);line-height:1.35}
+.last{padding:110px 0 150px}
+.small{font-size:16px;margin-top:16px}
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 32px;padding:24px 0 44px;font-size:16px;border-top:1px solid color-mix(in srgb,currentColor 30%,transparent)}
+footer p{margin:0;line-height:44px}
+footer nav{display:flex;flex-wrap:wrap;gap:0 24px}
+footer nav a{line-height:44px;text-decoration:none}
+footer nav a:hover{text-decoration:underline}
+
+@media(max-width:760px){
+  header{padding:16px 0}
+  .hero,.scene,.scene.turned{grid-template-columns:1fr;gap:44px}
+  .hero{padding:12px 0 72px}
+  .times{margin-top:36px}
+  .phone,.scene .phone{width:min(280px,78vw);border-radius:44px}
+  .scene{padding:52px 0}
+  .scene .words{order:-1}
+  .scene.turned>:first-child{order:0}
+  .window{transform:translateX(-46%) skewX(calc(var(--lean)*.6)) rotate(-3deg)}
+  .promise{padding:80px 0 30px}
+  .last{padding:70px 0 90px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* 처리방침, 약관, 지원 페이지: 볕 없이 조용한 종이 */
+.paper{--ink:#1e252c;background:#eef2f5;font-size:17px;line-height:1.8}
+.paper header,.paper main{width:min(660px,100% - 48px)}
+.paper main{padding-bottom:110px}
+.paper h1{font-size:clamp(26px,4vw,34px);line-height:1.35;margin-top:32px}
+.paper section+section{margin-top:80px;padding-top:44px;border-top:1px solid #cbd4dc}
+.paper p{max-width:none;text-wrap:wrap}
+.paper ul{margin:8px 0 0;padding-left:20px}
+.paper nav{display:flex;gap:24px;font-size:16px}
+.paper nav a{line-height:44px}
+.paper mark{background:#ffe58a;color:#1e252c}
+@media(prefers-color-scheme:dark){.paper{--ink:#f3e8d6;background:#1d232b}.paper section+section{border-color:#3b4550}}

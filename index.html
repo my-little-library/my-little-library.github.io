@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ko" data-time="day">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>My Little Library · 읽은 책과 하루를 꽂아 두는 서재</title>
+<meta name="description" content="읽은 책과 마음에 남은 구절, 오늘의 일기를 나만의 작은 도서관에 모아 보세요. 계정도 광고도 없는 아이폰 앱.">
+<meta name="theme-color" content="#c3cad1">
+<link rel="canonical" href="https://my-little-library.github.io/">
+<link rel="alternate" hreflang="ko" href="https://my-little-library.github.io/">
+<link rel="alternate" hreflang="en" href="https://my-little-library.github.io/en/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="My Little Library · 읽은 책과 하루를 꽂아 두는 서재">
+<meta property="og:description" content="읽은 책과 마음에 남은 구절, 오늘의 일기를 나만의 작은 도서관에 모아 보세요. 계정도 광고도 없는 아이폰 앱.">
+<meta property="og:url" content="https://my-little-library.github.io/">
+<meta property="og:image" content="https://my-little-library.github.io/media/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="media/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="media/icon-180.png">
+<link rel="stylesheet" href="style.css">
+<script>
+// 앱처럼 지금 시각의 볕으로 연다
+(function (h) {
+  document.documentElement.dataset.time = h >= 5 && h < 11 ? "morning" : h >= 11 && h < 17 ? "day" : h >= 17 && h < 20 ? "evening" : "night";
+})(new Date().getHours());
+</script>
+</head>
+<body>
+<div class="room" aria-hidden="true">
+  <div class="window"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <svg class="branch" viewBox="0 0 600 420"><g fill="currentColor">
+    <path d="M600 60Q400 96 200 210T10 330l-2-5Q110 262 200 200 400 84 600 48z"/>
+    <ellipse cx="470" cy="150" rx="66" ry="17" transform="rotate(38 470 150)"/><ellipse cx="400" cy="58" rx="62" ry="16" transform="rotate(12 400 58)"/>
+    <ellipse cx="350" cy="196" rx="62" ry="16" transform="rotate(52 350 196)"/><ellipse cx="286" cy="112" rx="60" ry="15" transform="rotate(8 286 112)"/>
+    <ellipse cx="236" cy="262" rx="58" ry="15" transform="rotate(56 236 262)"/><ellipse cx="170" cy="180" rx="56" ry="14" transform="rotate(2 170 180)"/>
+    <ellipse cx="120" cy="326" rx="50" ry="13" transform="rotate(48 120 326)"/><ellipse cx="66" cy="262" rx="48" ry="12" transform="rotate(-6 66 262)"/>
+  </g></svg>
+</div>
+
+<header>
+  <a class="logo" href="" aria-label="My Little Library"><svg viewBox="-20 -20 852 576" fill="currentColor" aria-hidden="true"><path d="M11 533L11 512L12 492L13 471L14 451L15 430L16 410L16 390L17 369L18 349L19 328L20 308L20 288L21 268L22 248L23 229L23 209L24 190L25 170L25 151L26 133L26 114L27 96L27 78L28 60L29 53L30 46L31 40L32 35L34 30L36 27L38 24L40 22L42 20L43 19L45 18L47 18L49 18L51 19L53 20L56 21L59 23L62 25L65 28L68 32L71 36L75 40L78 45L81 51L84 56L87 62L91 68L93 73L96 79L99 85L102 91L104 97L107 103L109 109L112 116L114 122L116 128L118 135L120 141L122 148L124 155L126 161L128 168L129 175L131 182L133 189L134 196L160 218L173 196L174 187L176 178L177 170L179 161L182 153L184 145L186 137L189 129L192 121L195 114L198 106L201 99L204 92L207 85L211 78L214 71L218 65L222 59L226 53L230 47L234 41L238 36L242 31L246 28L249 25L253 22L256 20L260 18L263 17L265 17L268 16L270 16L272 17L273 17L275 18L276 19L278 21L279 22L280 24L282 27L283 30L284 33L285 36L286 40L286 45L287 50L287 55L287 72L286 89L287 106L287 122L287 139L287 156L287 173L286 190L286 207L286 224L286 241L286 257L286 274L286 290L285 307L285 323L285 339L285 355L285 371L285 386L286 402L286 417L286 432L287 447L288 460L290 472L293 483L296 493L300 503L305 511L310 519L316 526L323 532L331 536L339 539L348 540L356 540L365 539L373 537L381 533L389 528L396 523L403 516L410 509L417 501L424 492L430 483L436 473L443 460L451 447L458 434L465 421L472 407L479 392L486 378L493 363L500 348L506 332L513 316L519 301L524 285L530 268L535 252L539 236L543 219L547 203L550 186L553 170L555 153L557 137L558 120L558 104L558 88L556 73L555 59L552 47L549 36L545 26L540 17L535 10L530 3L523 -2L516 -5L509 -8L501 -8L493 -7L485 -4L478 1L471 7L465 14L459 22L454 32L449 42L445 54L441 67L439 82L436 99L434 117L431 134L429 150L427 167L426 183L424 199L423 215L422 230L420 246L419 261L419 276L418 291L417 306L417 320L417 335L417 349L417 363L417 377L417 392L418 406L419 420L420 434L421 448L423 461L426 474L429 486L434 497L439 506L445 515L452 523L460 530L469 535L478 539L487 541L497 542L507 542L516 541L526 538L535 535L545 530L554 524L563 518L571 511L580 503L588 494L596 484L604 473L612 460L620 448L628 434L635 421L643 407L651 393L658 378L665 363L672 348L679 332L686 317L692 301L698 285L703 268L708 252L713 236L717 219L721 203L724 186L727 170L729 153L731 137L732 120L732 104L732 88L730 73L729 59L726 47L723 36L719 26L714 17L709 10L704 3L697 -2L690 -5L683 -8L675 -8L667 -7L659 -4L652 1L645 7L639 14L633 22L628 32L623 42L619 54L615 67L613 82L610 99L608 117L605 134L603 150L601 167L600 183L598 199L597 215L596 231L595 246L594 261L593 276L592 291L592 306L591 320L591 335L591 349L592 363L592 378L593 392L593 406L594 420L596 434L597 448L599 462L602 475L606 487L611 498L617 508L624 518L632 526L640 532L650 538L660 542L670 545L681 546L692 546L703 545L714 542L726 538L737 533L748 527L759 520L770 512L782 503L793 493L805 482L816 471L808 461L795 471L783 480L771 488L760 494L748 500L737 504L727 508L717 510L708 511L699 512L691 512L684 512L678 510L672 508L666 506L661 502L657 498L653 494L649 488L645 481L642 474L639 465L637 455L635 444L634 430L632 417L631 403L631 390L630 376L630 363L629 349L629 335L629 321L630 307L630 292L631 278L631 263L632 248L633 233L635 218L636 203L637 187L639 171L640 154L642 138L644 121L646 104L647 86L649 74L651 62L653 52L656 44L659 36L662 30L665 24L668 20L671 17L674 15L677 14L680 14L683 15L686 16L689 19L693 22L697 28L700 34L704 43L706 52L709 63L710 75L712 89L712 104L712 119L711 135L709 151L707 167L704 182L701 198L697 214L693 230L689 246L683 262L678 278L672 293L666 309L660 324L653 339L646 354L639 368L631 382L624 396L616 410L608 423L600 435L592 448L584 459L577 468L569 476L561 483L554 489L546 495L538 499L531 503L524 505L517 507L511 508L505 508L500 508L495 507L490 505L486 503L482 500L478 496L475 492L471 487L468 481L465 473L462 465L460 455L459 444L458 431L457 417L456 404L455 390L455 376L455 363L455 349L455 335L455 321L455 307L456 292L456 278L457 263L458 248L459 233L460 218L462 203L463 187L465 171L466 155L468 138L470 121L472 104L473 86L475 74L477 62L479 52L482 44L485 36L488 30L491 24L494 20L497 17L500 15L503 14L506 14L509 15L512 16L515 19L519 22L523 28L526 34L530 43L532 52L535 63L536 75L538 89L538 104L538 119L537 135L535 151L533 167L530 182L527 198L523 214L519 230L515 246L510 262L505 278L499 293L493 309L487 324L480 339L474 354L467 368L460 383L453 397L445 410L438 423L431 436L423 448L416 459L409 468L403 476L397 483L390 489L384 494L378 498L373 501L367 503L363 505L359 505L355 505L352 505L349 504L347 503L345 501L342 499L339 496L337 492L334 487L332 481L329 473L328 465L326 455L325 445L324 431L324 416L324 401L323 386L323 371L323 355L323 339L323 323L323 307L324 291L324 274L324 258L324 241L324 224L324 207L324 190L324 173L324 156L324 139L323 122L323 105L322 88L321 70L319 53L318 46L317 40L316 33L314 27L311 22L309 17L306 12L302 8L298 4L294 0L290 -2L285 -5L280 -6L275 -7L270 -7L265 -7L260 -6L255 -4L250 -2L245 1L240 4L235 8L231 12L226 17L221 23L217 28L212 34L208 41L204 47L200 54L196 61L192 68L188 75L184 82L180 89L177 97L173 105L170 112L167 120L163 128L160 136L157 145L153 153L150 161L147 170L143 178L140 187L148 182L171 189L169 181L167 174L165 166L164 159L162 152L159 144L157 137L155 130L153 123L150 116L148 110L145 103L142 96L139 89L136 83L133 76L130 70L126 64L123 58L119 51L115 45L111 39L107 33L102 27L97 22L92 17L87 12L82 8L77 5L71 2L66 -1L60 -2L55 -3L49 -4L44 -3L39 -2L34 0L29 4L25 7L21 12L18 17L16 22L13 29L11 35L10 43L9 51L8 60L7 77L7 95L6 114L6 132L5 151L5 170L4 189L3 208L3 228L2 248L1 267L1 287L-0 307L-1 328L-2 348L-3 368L-4 389L-4 409L-5 430L-6 450L-7 470L-8 491L-9 511L-11 531z"/><circle cx="0" cy="532" r="11"/><circle cx="154" cy="200" r="19"/><circle cx="812" cy="466" r="6"/></svg></a>
+  <a class="tongue" href="en/" lang="en">English</a>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="words">
+      <h1>읽은 책과 하루를<br>꽂아 두는 서재</h1>
+      <p class="lead">창으로 볕이 드는 방에 책이 한 권씩 쌓여요. 빛은 아침부터 밤까지 천천히 바뀌고, 어느 날은 고양이가 찾아와 책 위에서 잠이 들어요.</p>
+      <span class="get">App Store에서 곧 만나요</span>
+      <fieldset class="times">
+        <legend>지금 방의 볕</legend>
+        <label><input type="radio" name="time" value="morning"><span>아침</span></label>
+        <label><input type="radio" name="time" value="day" checked><span>한낮</span></label>
+        <label><input type="radio" name="time" value="evening"><span>저녁</span></label>
+        <label><input type="radio" name="time" value="night"><span>밤</span></label>
+      </fieldset>
+    </div>
+    <div class="phone hours" role="img" aria-label="앱의 홈 화면. 볕이 드는 책상 위에 『하늘과 바람과 별과 시』가 놓여 있다">
+      <img class="morning" src="media/home-morning-ko.webp" width="780" height="1696" alt="">
+      <img class="day" src="media/home-day-ko.webp" width="780" height="1696" alt="">
+      <img class="evening" src="media/home-evening-ko.webp" width="780" height="1696" alt="">
+      <img class="night" src="media/home-night-ko.webp" width="780" height="1696" alt="">
+    </div>
+  </section>
+
+  <section class="scene">
+    <div class="phone"><img src="media/library-ko.webp" width="780" height="1696" loading="lazy" alt="서재 화면. 읽는 책이 쌓여 있고 아래 책장에 다 읽은 책이 꽂혀 있다"></div>
+    <div class="words"><h2>다 읽은 책은 책장에</h2><p>바코드를 비추면 책을 찾아 줘요. 읽는 동안은 책상에 쌓이고, 마지막 쪽을 덮으면 그해의 책장에 꽂혀요.</p></div>
+  </section>
+
+  <section class="scene turned">
+    <div class="film"><div class="phone"><video src="media/film-ko.mp4" poster="media/film-ko.webp" width="720" height="1566" muted loop playsinline preload="none" aria-label="앱을 쓰는 모습. 책을 넘겨 보고 펼쳐 구절을 읽은 뒤 서재와 일기를 둘러본다"></video></div>
+      <button type="button" class="play" data-play="영상 재생" data-pause="영상 멈추기" aria-label="영상 재생"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="go" d="M8 5v14l11-7z"/><path class="stop" d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg></button></div>
+    <div class="words"><h2>멈춰 선 문장도 함께</h2><p>책을 찍고 마음에 남은 줄만 골라 담아요. 나중에 그 책을 펼치면 담아 둔 구절이 기다리고 있어요.</p></div>
+  </section>
+
+  <section class="scene">
+    <div class="phone"><img src="media/diary-ko.webp" width="780" height="1696" loading="lazy" alt="일기 화면. 12월 25일 아래에 2024년과 2025년의 일기가 이어진다"></div>
+    <div class="words"><h2>작년 오늘의 나</h2><p>말하거나 적어서 하루를 남겨요. 한 장을 펴면 지난해의 오늘이 나란히 보여요. 사진과 글을 마음대로 놓아 꾸밀 수도 있어요.</p></div>
+  </section>
+
+  <section class="scene turned">
+    <div class="phone"><img src="media/stationery-ko.webp" width="780" height="1696" loading="lazy" alt="문구점 화면. 도토리, 귤, 고슴도치 같은 스티커와 종이가 놓여 있다"></div>
+    <div class="words"><h2>기록한 날마다 하나씩</h2><p>스티커와 종이, 책갈피와 선반 소품을 문구점에서 골라 와요. 일기와 책 표지를 꾸미고 서재에 놓아요.</p></div>
+  </section>
+
+  <section class="promise">
+    <h2>계정이 없어요. 광고도 없어요.<br>기록은 내 아이폰 안에 있어요.</h2>
+    <p>백업도 내가 고른 자리에만 두고, 앱이 밖으로 보내는 것은 책을 찾을 때 쓰는 책 번호뿐이에요. 연속 기록도 순위도 없으니, 한 달에 한 권이어도 괜찮아요.</p>
+  </section>
+
+  <section class="last" id="download">
+    <h2>한 권부터 꽂아 볼까요?</h2>
+    <span class="get">App Store에서 곧 만나요</span>
+    <p class="small">iPhone, iOS 17 이상. 한국어와 영어.</p>
+  </section>
+</main>
+
+<footer>
+  <nav><a href="privacy.html#ko">개인정보 처리방침</a><a href="terms.html#ko">이용약관</a><a href="support.html#ko">도움말과 문의</a></nav>
+  <p>© 2027 My Little Library</p>
+</footer>
+<script src="site.js" defer></script>
+</body>
+</html>

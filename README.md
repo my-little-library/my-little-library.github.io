@@ -1,0 +1,75 @@
+<p align="center">
+  <img src="media/icon-180.png" width="96" alt="나의 작은 도서관 로고">
+</p>
+
+<h1 align="center">나의 작은 도서관</h1>
+
+<p align="center"><b>한국어</b> · <a href="README.en.md">English</a></p>
+
+<p align="center">
+  <b>읽은 책과 하루를 꽂아 두는 서재</b><br>
+  창으로 볕이 드는 방에 책이 한 권씩 쌓이는 아이폰 앱
+</p>
+
+<p align="center">
+  <a href="https://my-little-library.github.io">소개 페이지</a> ·
+  <a href="https://my-little-library.github.io/support.html">도움말</a> ·
+  <a href="https://my-little-library.github.io/privacy.html">개인정보 처리방침</a> ·
+  <a href="https://my-little-library.github.io/terms.html">이용약관</a>
+</p>
+
+<p align="center">
+  <img src="media/film-ko.gif" width="280" alt="앱을 쓰는 모습. 책을 넘겨 보고 펼쳐 구절을 읽은 뒤 서재와 일기, 소장품을 둘러본다">
+</p>
+
+> **곧 App Store에서 만나요.** 지금은 출시를 준비하고 있어요.
+
+---
+
+## 이런 앱이에요
+
+읽은 책과 마음에 남은 구절, 오늘의 일기를 한곳에 모아 둬요.
+며칠 쉬어도 탓하지 않아요. 다시 열면 읽던 책이 그 자리에 놓여 있어요.
+
+| | | |
+|:---:|:---:|:---:|
+| <img src="media/library-ko.webp" width="220" alt="서재 화면"> | <img src="media/diary-ko.webp" width="220" alt="일기 화면"> | <img src="media/stationery-ko.webp" width="220" alt="문구점 화면"> |
+| **서재** | **일기** | **문구점** |
+| 바코드를 비추면 책을 찾아 주고, 다 읽으면 그해의 책장에 꽂혀요. | 말하거나 적어서 남기고, 지난해의 오늘과 나란히 봐요. | 기록한 날마다 스티커와 종이, 소품을 하나씩 골라 와요. |
+
+### 이런 것도 있어요
+
+- **구절**: 책을 찍고 마음에 남은 줄만 골라 담아요.
+- **하루의 볕**: 아침과 낮, 해 질 녘과 밤에 따라 방의 빛이 달라져요.
+- **꾸미는 표지와 일기**: 사진과 스티커, 글씨를 놓아 나만의 책으로 만들어요.
+- **한국어 · 영어**: 아이폰의 언어 설정을 따라가요.
+
+<p align="center">
+  <img src="media/home-morning-ko.webp" width="180" alt="아침의 홈 화면">
+  <img src="media/home-day-ko.webp" width="180" alt="낮의 홈 화면">
+  <img src="media/home-evening-ko.webp" width="180" alt="해 질 녘의 홈 화면">
+  <img src="media/home-night-ko.webp" width="180" alt="밤의 홈 화면">
+</p>
+
+## 기록은 내 아이폰 안에
+
+계정도 광고도 없어요. 기록은 내 아이폰 안에 있고, 앱이 밖으로 보내는 것은 책을 찾을 때 쓰는 책 번호(ISBN)뿐이에요.
+
+---
+
+<details>
+<summary><b>이 저장소에 대해</b> (소개 페이지 소스)</summary>
+
+<br>
+
+소개 페이지와 도움말, 개인정보 처리방침, 이용약관이 들어 있어요. 앱의 코드는 없어요.
+
+- 정적 HTML · CSS만 써요. 영어판 소개는 `en/` 아래에 있어요.
+- 내 컴퓨터에서 보기: `python3 -m http.server 8765` 뒤 `http://localhost:8765`
+- 이 안의 파일은 앱 저장소의 `tools/make_site.py`가 만들어요. 여기서 바로 고치면 다음에 올릴 때 덮어써요.
+
+</details>
+
+## 저작권
+
+© 2027 My Little Library. 글과 그림을 포함한 이 저장소의 내용은 따로 허락 없이 가져다 쓸 수 없어요.
