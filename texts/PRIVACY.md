@@ -3,7 +3,7 @@
 ## 한국어
 
 **My Little Library 개인정보 처리방침**
-시행일: [날짜] · 만든 이: [이름 또는 상호] · 문의: mylittlelibrary.support@gmail.com
+시행일: 2027년 1월 1일 · 만든 이: 이세민 · 문의: mylittlelibrary.support@gmail.com
 
 **모으지 않아요.** My Little Library는 회원가입이 없고, 책, 구절, 일기, 사진, 이용 기록을 모으거나 받아 보지 않습니다. 광고와 분석 도구도 넣지 않았습니다.
 
@@ -22,20 +22,20 @@
 
 **보관 기간과 제3자 제공.** 만든 이가 가진 개인정보가 없으므로 따로 보관하거나, 다른 곳에 제공하거나, 처리를 맡기는 정보가 없습니다. Open Library는 미국에 있는 서비스라 책 번호와 접속 정보(IP 주소)가 미국으로 전해질 수 있습니다. 원하지 않으면 책 정보를 직접 적어 넣을 수 있고, 그때는 아무것도 보내지 않습니다.
 
-**문의를 보내면.** 이메일로 문의하면 답하는 데 필요한 이메일 주소와 적어 주신 내용만 쓰고, 문의가 끝난 뒤 [1년] 안에 지웁니다.
+**문의를 보내면.** 이메일로 문의하면 답하는 데 필요한 이메일 주소와 적어 주신 내용만 쓰고, 문의가 끝난 뒤 1년 안에 지웁니다.
 
 **어린이.** 나이를 묻지 않으며, 어린이의 정보를 포함해 누구의 개인정보도 모으지 않습니다.
 
-**권리와 책임자.** 개인정보에 관해 알고 싶은 것, 고치거나 지우고 싶은 것이 있으면 연락해 주세요. 개인정보 보호책임자: [이름], mylittlelibrary.support@gmail.com. 다툼이 있으면 개인정보침해신고센터(국번 없이 118, privacy.kisa.or.kr)나 개인정보분쟁조정위원회(1833-6972, kopico.go.kr)에 도움을 구할 수 있습니다.
+**권리와 책임자.** 개인정보에 관해 알고 싶은 것, 고치거나 지우고 싶은 것이 있으면 연락해 주세요. 개인정보 보호책임자: 이세민, mylittlelibrary.support@gmail.com. 다툼이 있으면 개인정보침해신고센터(국번 없이 118, privacy.kisa.or.kr)나 개인정보분쟁조정위원회(1833-6972, kopico.go.kr)에 도움을 구할 수 있습니다.
 
 **바뀌는 것이 있으면** 이 글을 고치고 시행일을 새로 적습니다.
 
-© 2027 [이름 또는 상호]
+© 2027 이세민
 
 ## English
 
 **My Little Library Privacy Policy**
-Effective: [date] · Developer: [name] · Contact: mylittlelibrary.support@gmail.com
+Effective: January 1, 2027 · Developer: LEE SE MIN · Contact: mylittlelibrary.support@gmail.com
 
 **We don't collect your data.** There is no account. Your books, quotes, diary, photos and usage never reach us, and the app contains no ads or analytics.
 
@@ -49,12 +49,12 @@ Effective: [date] · Developer: [name] · Contact: mylittlelibrary.support@gmail
 
 **Retention and sharing.** We hold no personal data, so there is nothing to retain, share or outsource. Open Library is based in the United States, so the ISBN and your IP address may be sent there. You can type in book details yourself instead, and nothing is sent.
 
-**If you contact us.** We use your email address and message only to reply, and delete them within [1 year] after your question is resolved.
+**If you contact us.** We use your email address and message only to reply, and delete them within 1 year after your question is resolved.
 
 **Children.** We do not ask for age and do not collect personal data from anyone, including children.
 
-**Your rights.** For any privacy question or request, contact [name] at mylittlelibrary.support@gmail.com.
+**Your rights.** For any privacy question or request, contact LEE SE MIN at mylittlelibrary.support@gmail.com.
 
 **Changes** will be posted here with a new effective date.
 
-© 2027 [name]
+© 2027 LEE SE MIN

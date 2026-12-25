@@ -3,7 +3,7 @@
 ## 한국어
 
 **My Little Library 도움말과 문의**
-문의: mylittlelibrary.support@gmail.com · 만든 이: [이름 또는 상호]
+문의: mylittlelibrary.support@gmail.com · 만든 이: 이세민
 
 궁금한 점이나 불편한 점, 있었으면 하는 기능을 이메일로 알려 주세요. 아이폰 기종과 iOS 버전, 앱 버전(설정의 앱 정보)을 함께 적어 주시면 더 빨리 살펴볼 수 있습니다.
 
@@ -20,7 +20,7 @@
 ## English
 
 **My Little Library Help & Support**
-Contact: mylittlelibrary.support@gmail.com · Developer: [name]
+Contact: mylittlelibrary.support@gmail.com · Developer: LEE SE MIN
 
 Questions, problems and ideas are all welcome by email. It helps if you include your iPhone model, iOS version and app version (Settings, then About).
 

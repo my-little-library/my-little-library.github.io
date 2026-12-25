@@ -3,9 +3,9 @@
 ## 한국어
 
 **My Little Library 이용약관**
-시행일: [날짜] · 만든 이: [이름 또는 상호] · 문의: mylittlelibrary.support@gmail.com
+시행일: 2027년 1월 1일 · 만든 이: 이세민 · 문의: mylittlelibrary.support@gmail.com
 
-**1. 이 약관에 대하여.** 이 약관은 [이름 또는 상호](이하 "만든 이")가 제공하는 아이폰 앱 My Little Library(이하 "앱")를 쓰는 조건을 정합니다. 여기에서 정하지 않은 것은 Apple의 표준 최종 사용자 사용권 계약과 대한민국 법령을 따릅니다. 두 글이 다르면 Apple과의 관계에서는 Apple의 계약이 먼저입니다.
+**1. 이 약관에 대하여.** 이 약관은 이세민(이하 "만든 이")이 제공하는 아이폰 앱 My Little Library(이하 "앱")를 쓰는 조건을 정합니다. 여기에서 정하지 않은 것은 Apple의 표준 최종 사용자 사용권 계약과 대한민국 법령을 따릅니다. 두 글이 다르면 Apple과의 관계에서는 Apple의 계약이 먼저입니다.
 
 **2. 앱을 쓰는 권리.** 만든 이는 사용자가 자신의 Apple 기기에서 개인적이고 비상업적인 목적으로 앱을 쓸 수 있도록 허락합니다. 이 권리는 다른 사람에게 넘길 수 없습니다. 법령이 허용하는 경우를 빼고, 앱을 복제해 배포하거나 고쳐서 다시 배포할 수 없습니다.
 
@@ -29,14 +29,14 @@
 
 **12. 준거법.** 이 약관은 대한민국 법을 따르고, 다툼이 생기면 민사소송법에 따른 법원에서 해결합니다. 다른 나라에 사는 소비자가 그 나라의 법으로 받는 보호는 그대로 유지됩니다.
 
-© 2027 [이름 또는 상호]
+© 2027 이세민
 
 ## English
 
 **My Little Library Terms of Use**
-Effective: [date] · Developer: [name] · Contact: mylittlelibrary.support@gmail.com
+Effective: January 1, 2027 · Developer: LEE SE MIN · Contact: mylittlelibrary.support@gmail.com
 
-**1. About these terms.** These terms cover your use of My Little Library (the "app"), an iPhone app provided by [name] (the "developer"). Anything not covered here follows Apple's Standard End User License Agreement and the laws of the Republic of Korea. If the two differ, Apple's agreement prevails in matters involving Apple.
+**1. About these terms.** These terms cover your use of My Little Library (the "app"), an iPhone app provided by LEE SE MIN (the "developer"). Anything not covered here follows Apple's Standard End User License Agreement and the laws of the Republic of Korea. If the two differ, Apple's agreement prevails in matters involving Apple.
 
 **2. Your license.** You may use the app on your own Apple devices, for personal and non-commercial purposes. The license cannot be transferred. Except where the law allows it, you may not copy and distribute the app, or modify and redistribute it.
 
@@ -60,4 +60,4 @@ Effective: [date] · Developer: [name] · Contact: mylittlelibrary.support@gmail
 
 **12. Governing law.** These terms are governed by the laws of the Republic of Korea, and disputes go to the courts determined under its Civil Procedure Act. Consumers living elsewhere keep the protections of their local law.
 
-© 2027 [name]
+© 2027 LEE SE MIN
