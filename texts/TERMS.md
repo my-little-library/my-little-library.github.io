@@ -9,7 +9,7 @@
 
 **2. 앱을 쓰는 권리.** 만든 이는 사용자가 자신의 Apple 기기에서 개인적이고 비상업적인 목적으로 앱을 쓸 수 있도록 허락합니다. 이 권리는 다른 사람에게 넘길 수 없습니다. 법령이 허용하는 경우를 빼고, 앱을 복제해 배포하거나 고쳐서 다시 배포할 수 없습니다.
 
-**3. 요금.** 지금 앱의 모든 기능은 무료이며 회원가입이 없습니다. 서재 맨 아래에 Google의 광고가 나옵니다. 광고의 내용과 광고로 연결된 곳은 만든 이가 운영하지 않습니다. 나중에 유료 기능이 생기면 결제하기 전에 내용과 값을 알리고, 동의 없이 요금을 받지 않습니다.
+**3. 요금.** 지금 앱의 모든 기능은 무료이며 회원가입이 없습니다. 서재와 내 자리에 Google의 광고가 나옵니다. 광고의 내용과 광고로 연결된 곳은 만든 이가 운영하지 않습니다. 나중에 유료 기능이 생기면 결제하기 전에 내용과 값을 알리고, 동의 없이 요금을 받지 않습니다.
 
 **4. 기록은 사용자의 것.** 사용자가 적고 찍고 꾸민 기록의 권리는 사용자에게 있습니다. 만든 이는 그 기록을 받아 보지 않으며 어떤 권리도 갖지 않습니다.
 
@@ -40,7 +40,7 @@ Effective: January 1, 2027 · Developer: Semin Lee · Contact: mylittlelibrary.s
 
 **2. Your license.** You may use the app on your own Apple devices, for personal and non-commercial purposes. The license cannot be transferred. Except where the law allows it, you may not copy and distribute the app, or modify and redistribute it.
 
-**3. Price.** Every feature is currently free, with no account. A Google ad appears at the bottom of the Library. The developer does not run the advertised products or sites. If paid features are added, you will see what they are and what they cost before you pay. You will never be charged without agreeing first.
+**3. Price.** Every feature is currently free, with no account. Google ads appear in the Library and My Corner. The developer does not run the advertised products or sites. If paid features are added, you will see what they are and what they cost before you pay. You will never be charged without agreeing first.
 
 **4. Your records are yours.** You keep all rights in what you write, photograph and decorate. The developer never receives your records and claims no rights in them.
 
