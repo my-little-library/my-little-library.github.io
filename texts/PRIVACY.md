@@ -21,7 +21,7 @@
 - 카메라: 바코드, 표지, 구절을 찍을 때
 - 마이크와 음성 인식: 말로 일기를 남길 때. 아이폰 안에서만 글로 옮기고 소리는 저장하지 않습니다.
 - 사진 추가: 카드 그림과 꾸민 일기를 사진 앱에 담을 때
-- Face ID: 앱 잠금을 켰을 때. 아이폰에 암호가 없으면 확인할 방법이 없어 잠기지 않습니다.
+- Face ID: 앱 잠금을 켰을 때. 아이폰에 암호가 없으면 확인할 방법이 없어 잠기지 않습니다. 앱 비밀번호를 정하면 이 아이폰 안에만 알아볼 수 없게 바꾸어 저장하고, 어디로도 보내지 않습니다.
 - 알림: 고른 알림과 쪽지가 열리는 날을 알릴 때. 알림을 허락하면 쪽지 알림은 켜진 채로 시작하며, 설정에서 끌 수 있습니다.
 
 **지우기.** 기록은 앱에서 언제든 지울 수 있고, 앱을 지우면 함께 사라집니다. 내보낸 파일과 자동 백업 파일, 사진 앱에 담거나 다른 앱으로 나눈 그림은 직접 지워야 합니다.
@@ -55,7 +55,7 @@ Effective: January 1, 2027 · Developer: Semin Lee · Contact: mylittlelibrary.s
 
 **Ads are served by Google.** When you open the Library or My Corner, Google's ad software (AdMob) fetches ads. Google may receive your IP address, device information and identifiers, whether you saw or tapped the ad, and performance and diagnostic data about its software. We request ads that are not personalized, and never pass your books, quotes, diary, photos or searches to them. See policies.google.com/technologies/partner-sites for how Google uses this information. No ad is fetched if you open neither of them or are offline.
 
-**Permissions are requested only when needed.** Camera: barcodes, covers and passages. Microphone and speech recognition: spoken diary entries, transcribed on your iPhone; audio is not saved. Add to Photos: saving cards and decorated diary pages. Face ID: app lock, which cannot lock if your iPhone has no passcode. Notifications: the reminders you turn on, and the day a letter opens. Letter notices start on once you allow notifications, and you can turn them off in Settings.
+**Permissions are requested only when needed.** Camera: barcodes, covers and passages. Microphone and speech recognition: spoken diary entries, transcribed on your iPhone; audio is not saved. Add to Photos: saving cards and decorated diary pages. Face ID: app lock, which cannot lock if your iPhone has no passcode. If you set an app passcode, it is kept only on this iPhone in scrambled form and never sent anywhere. Notifications: the reminders you turn on, and the day a letter opens. Letter notices start on once you allow notifications, and you can turn them off in Settings.
 
 **Deleting.** You can delete records in the app at any time. Deleting the app deletes them all, except files you exported or backed up and images you saved to Photos or shared.
 

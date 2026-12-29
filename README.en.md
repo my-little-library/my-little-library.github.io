@@ -35,13 +35,16 @@ Take a few days off and nothing scolds you. Your book is right where you left it
 |:---:|:---:|:---:|
 | <img src="media/library-en.webp" width="220" alt="Library screen"> | <img src="media/diary-en.webp" width="220" alt="Diary screen"> | <img src="media/stationery-en.webp" width="220" alt="Stationery shop screen"> |
 | **Library** | **Diary** | **Stationery** |
-| Scan a barcode to find a book. When you finish it, it joins that year's shelf. | Speak or write, then see it beside the same day in past years. | Pick a sticker, paper or small object for each day you keep a record. |
+| Scan a barcode to find a book. When you finish it, it joins that year's shelf. | Speak or write, then see it beside the same day in past years. | Every badge brings stickers, paper or something small for your shelf. |
 
 ### Also inside
 
 - **Passages**: photograph a page and keep only the lines you love.
 - **Light through the day**: the room changes from morning to noon, dusk and night.
 - **Covers and pages to decorate**: arrange photos, stickers and lettering.
+- **Weather at the window**: choose a city and its rain and snow show on the glass.
+- **Badges**: stitched onto cloth as you read and write. Take a break and nothing is lost.
+- **Lock and backup**: lock the app with Face ID or its own passcode, and back up to a folder you choose.
 - **Korean · English**: follows your iPhone's language.
 
 <p align="center">
