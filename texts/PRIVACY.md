@@ -13,6 +13,8 @@
 
 **날씨를 볼 도시를 고르면 그 도시의 좌표만 보내요.** 홈의 창에 비와 눈을 보여 주려고, 고른 도시의 좌표를 Apple 날씨(WeatherKit)에 보냅니다. 앱을 쓰는 동안 한 시간에 한 번까지 보내며, 위치 권한을 묻거나 지금 있는 곳을 알아내지 않습니다. Apple이 접속한 IP 주소를 볼 수 있으며, 이는 Apple의 방침을 따릅니다. 도시를 고르지 않거나 설정에서 맑음, 비, 눈을 직접 고르면 보내지 않습니다.
 
+**새 버전이 있는지 하루 한 번 확인해요.** 앱이 GitHub에 있는 우리 웹사이트의 파일을 읽습니다. 앱의 버전이나 기기 정보, 기록은 보내지 않으며, 인터넷 연결의 특성상 GitHub가 IP 주소를 볼 수 있습니다.
+
 **광고는 Google이 보여 줘요.** 서재나 내 자리를 열면 Google의 광고 도구(AdMob)가 광고를 가져옵니다. 이때 IP 주소, 기기에 관한 정보와 기기 번호, 광고를 보았거나 눌렀는지, 도구의 성능과 오류에 관한 정보가 Google에 전해질 수 있습니다. 관심사에 맞춘 광고가 아닌 광고를 요청하며, 책, 구절, 일기, 사진, 찾은 낱말은 광고에 넘기지 않습니다. Google이 정보를 다루는 방법은 policies.google.com/technologies/partner-sites 에 있습니다. 서재와 내 자리를 열지 않거나 인터넷을 끄면 광고를 가져오지 않습니다.
 
 **권한은 그 기능을 쓸 때만 물어요.**
@@ -48,6 +50,8 @@ Effective: January 1, 2027 · Developer: Semin Lee · Contact: mylittlelibrary.s
 **To look up a book, only its number is sent.** When you scan a barcode, or type an ISBN and tap Find, the ISBN is sent to the National Library of Korea and Open Library (Internet Archive) to fetch the book details and cover. Tapping the bookstore link opens Aladin in your browser with the ISBN. As with any connection, those services can see your IP address and handle it under their own policies. Your name, diary, quotes and photos are never sent.
 
 **If you choose a city for the weather, only its coordinates are sent.** To show rain and snow in the window on Home, the coordinates of the city you choose are sent to Apple Weather (WeatherKit), at most once an hour while you use the app. We do not ask for location access or find out where you are. Apple can see your IP address and handles it under its own policy. Nothing is sent if you do not choose a city, or if you pick clear, rain or snow yourself in Settings.
+
+**The app checks for a new version once a day.** It reads a file on our website, hosted by GitHub. The app version, device details and your records are not sent. As with any connection, GitHub can see your IP address.
 
 **Ads are served by Google.** When you open the Library or My Corner, Google's ad software (AdMob) fetches ads. Google may receive your IP address, device information and identifiers, whether you saw or tapped the ad, and performance and diagnostic data about its software. We request ads that are not personalized, and never pass your books, quotes, diary, photos or searches to them. See policies.google.com/technologies/partner-sites for how Google uses this information. No ad is fetched if you open neither of them or are offline.
 
