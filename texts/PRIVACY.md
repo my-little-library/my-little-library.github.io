@@ -15,7 +15,7 @@
 
 **새 버전이 있는지 하루 한 번 확인해요.** 앱이 GitHub에 있는 우리 웹사이트의 파일을 읽습니다. 앱의 버전이나 기기 정보, 기록은 보내지 않으며, 인터넷 연결의 특성상 GitHub가 IP 주소를 볼 수 있습니다.
 
-**광고는 Google이 보여 줘요.** 서재나 내 자리를 열면 Google의 광고 도구(AdMob)가 광고를 가져옵니다. 이때 IP 주소, 기기에 관한 정보와 기기 번호, 광고를 보았거나 눌렀는지, 도구의 성능과 오류에 관한 정보가 Google에 전해질 수 있습니다. 관심사에 맞춘 광고가 아닌 광고를 요청하며, 책, 구절, 일기, 사진, 찾은 낱말은 광고에 넘기지 않습니다. Google이 정보를 다루는 방법은 policies.google.com/technologies/partner-sites 에 있습니다. 서재와 내 자리를 열지 않거나 인터넷을 끄면 광고를 가져오지 않습니다.
+**광고는 Google이 보여 줘요.** 서재나 내 자리를 열면 Google의 광고 도구(AdMob)가 광고를 가져옵니다. 이때 IP 주소, 기기에 관한 정보와 기기 번호, 광고를 보았거나 눌렀는지, 도구의 성능과 오류에 관한 정보가 Google에 전해질 수 있습니다. 관심사에 맞춘 광고가 아닌 광고를 요청하며, 책, 구절, 일기, 사진, 찾은 낱말은 광고에 넘기지 않습니다. 광고가 처음 나오기 전에 아이폰이 추적을 허용할지 묻습니다(아이폰의 설정에서 추적 요청을 막아 두었으면 묻지 않고, 허용하지 않은 것으로 봅니다). 허용하면 Google이 광고용 기기 번호(IDFA)를 받아 같은 광고의 되풀이를 줄이고 광고 효과를 재는 데 쓸 수 있습니다. 허용하지 않으면 이 번호는 전해지지 않으며, 앱의 기능은 똑같이 쓸 수 있습니다. 답은 아이폰의 설정 → 개인정보 보호 및 보안 → 추적에서 언제든 바꿀 수 있습니다. Google이 정보를 다루는 방법은 policies.google.com/technologies/partner-sites 에 있습니다. 서재와 내 자리를 열지 않거나 인터넷을 끄면 광고를 가져오지 않습니다.
 
 **권한은 그 기능을 쓸 때만 물어요.**
 - 카메라: 바코드, 표지, 구절을 찍을 때
@@ -53,7 +53,7 @@ Effective: January 1, 2027 · Developer: Semin Lee · Contact: mylittlelibrary.s
 
 **The app checks for a new version once a day.** It reads a file on our website, hosted by GitHub. The app version, device details and your records are not sent. As with any connection, GitHub can see your IP address.
 
-**Ads are served by Google.** When you open the Library or My Corner, Google's ad software (AdMob) fetches ads. Google may receive your IP address, device information and identifiers, whether you saw or tapped the ad, and performance and diagnostic data about its software. We request ads that are not personalized, and never pass your books, quotes, diary, photos or searches to them. See policies.google.com/technologies/partner-sites for how Google uses this information. No ad is fetched if you open neither of them or are offline.
+**Ads are served by Google.** When you open the Library or My Corner, Google's ad software (AdMob) fetches ads. Google may receive your IP address, device information and identifiers, whether you saw or tapped the ad, and performance and diagnostic data about its software. We request ads that are not personalized, and never pass your books, quotes, diary, photos or searches to them. Before the first ad, your iPhone asks whether to allow tracking (if tracking requests are turned off in Settings, it does not ask, and tracking stays off). If you allow it, Google may receive your device’s advertising identifier (IDFA) and use it to limit repeated ads and measure ad performance. If you don’t, that identifier is not sent, and every feature works the same. You can change your answer at any time in Settings → Privacy & Security → Tracking. See policies.google.com/technologies/partner-sites for how Google uses this information. No ad is fetched if you open neither of them or are offline.
 
 **Permissions are requested only when needed.** Camera: barcodes, covers and passages. Microphone and speech recognition: spoken diary entries, transcribed on your iPhone; audio is not saved. Add to Photos: saving cards and decorated diary pages. Face ID: app lock, which cannot lock if your iPhone has no passcode. If you set an app passcode, it is kept only on this iPhone in scrambled form and never sent anywhere. Notifications: the reminders you turn on, and the day a letter opens. Letter notices start on once you allow notifications, and you can turn them off in Settings.
 
