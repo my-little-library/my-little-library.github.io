@@ -15,7 +15,7 @@
 
 **5. 다른 사람의 저작물.** 책의 표지와 글에는 저작권이 있습니다. 담아 둔 구절과 표지는 개인적으로 보는 데 쓰고, 카드로 나누거나 다른 곳에 올릴 때는 출처를 밝히고 저작권법이 허용하는 범위를 지켜 주세요. 그 책임은 나눈 사람에게 있습니다.
 
-**6. 책 정보와 바깥 사이트.** 책 정보는 국립중앙도서관과 Open Library에서 가져오며 빠지거나 틀린 내용이 있을 수 있습니다. 앱에서 열리는 서점은 만든 이가 운영하지 않으며, 그곳에서 산 물건과 서비스는 해당 서점의 약관을 따릅니다.
+**6. 책 정보와 바깥 사이트.** 책 정보는 국립중앙도서관과 Open Library에서 가져오며 빠지거나 틀린 내용이 있을 수 있습니다. 앱에서 열리는 서점은 만든 이가 운영하지 않으며, 그곳에서 산 물건과 서비스는 해당 서점의 약관을 따릅니다. 주문과 배송, 교환과 환불은 서점이 맡으며, 만든 이는 서점의 판매로 수익을 받지 않습니다.
 
 **7. 백업.** 기록은 만든 이에게 오지 않으므로 만든 이가 되살려 드릴 수 없습니다. 따로 백업하지 않은 채 앱을 지우거나 아이폰을 잃어버리면 기록도 사라집니다. 설정의 백업을 이용해 주세요. 내보낸 파일은 암호화되지 않으므로 보관에 주의해 주세요.
 
@@ -46,7 +46,7 @@ Effective: January 1, 2027 · Developer: Semin Lee · Contact: mylittlelibrary.s
 
 **5. Other people's work.** Book covers and text are protected by copyright. Keep saved passages and covers for personal use. When you share a card or post it elsewhere, credit the source and stay within what copyright law allows. You are responsible for what you share.
 
-**6. Book information and other sites.** Book details come from the National Library of Korea and Open Library and may be incomplete or wrong. Bookstores opened from the app are not run by the developer; purchases there follow the store's own terms.
+**6. Book information and other sites.** Book details come from the National Library of Korea and Open Library and may be incomplete or wrong. Bookstores opened from the app are not run by the developer; purchases there follow the store's own terms. The store handles orders, delivery, exchanges and refunds, and the developer earns nothing from its sales.
 
 **7. Backups.** The developer never receives your records and cannot recover them. If you delete the app or lose your iPhone without a backup, they are lost. Please use Backup in Settings. Exported files are not encrypted, so keep them somewhere safe.
 
