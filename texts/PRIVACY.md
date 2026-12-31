@@ -3,7 +3,7 @@
 ## 한국어
 
 **My Little Library 개인정보 처리방침**
-시행일: 2027년 1월 1일 · 문의: mylittlelibrary.support@gmail.com
+시행일: 2027년 1월 1일 · 문의: support@matstudio.dev
 
 **모으지 않아요.** My Little Library는 회원가입이 없고, 만든 이는 책, 구절, 일기, 사진, 이용 기록을 모으거나 받아 보지 않습니다. 다만 서재와 내 자리에 Google의 광고가 있어, 광고를 보여 주는 데 필요한 정보를 Google이 받습니다.
 
@@ -28,11 +28,11 @@
 
 **보관 기간과 제3자 제공.** 만든 이가 가진 개인정보가 없으므로 따로 보관하는 정보가 없습니다. 광고에 필요한 정보는 미국의 Google LLC가 앱에서 직접 받으며, 보관 기간은 Google의 방침을 따릅니다. Open Library는 미국에 있는 서비스라 책 번호와 접속 정보(IP 주소)가 미국으로 전해질 수 있습니다. 원하지 않으면 책 정보를 직접 적어 넣을 수 있고, 그때는 책 번호를 보내지 않습니다.
 
-**문의를 보내면.** 이메일로 문의하면 답하는 데 필요한 이메일 주소와 적어 주신 내용만 쓰고, 문의가 끝난 뒤 1년 안에 지웁니다.
+**문의를 보내면.** 문의 메일은 메일 전달 서비스(ImprovMX)를 거쳐 Gmail로 받습니다. 이메일로 문의하면 답하는 데 필요한 이메일 주소와 적어 주신 내용만 쓰고, 문의가 끝난 뒤 1년 안에 지웁니다.
 
 **어린이.** 나이를 묻지 않으며, 만든 이는 어린이의 정보를 포함해 누구의 개인정보도 모으지 않습니다. 광고는 모든 나이가 볼 수 있는 등급으로만 요청합니다.
 
-**권리와 책임자.** 개인정보에 관해 알고 싶은 것, 고치거나 지우고 싶은 것이 있으면 연락해 주세요. 개인정보 보호와 문의를 맡는 곳: My Little Library 개인정보 담당, mylittlelibrary.support@gmail.com. 다툼이 있으면 개인정보침해신고센터(국번 없이 118, privacy.kisa.or.kr)나 개인정보분쟁조정위원회(1833-6972, kopico.go.kr)에 도움을 구할 수 있습니다.
+**권리와 책임자.** 개인정보에 관해 알고 싶은 것, 고치거나 지우고 싶은 것이 있으면 연락해 주세요. 개인정보 보호와 문의를 맡는 곳: My Little Library 개인정보 담당, support@matstudio.dev. 다툼이 있으면 개인정보침해신고센터(국번 없이 118, privacy.kisa.or.kr)나 개인정보분쟁조정위원회(1833-6972, kopico.go.kr)에 도움을 구할 수 있습니다.
 
 **바뀌는 것이 있으면** 이 글을 고치고 시행일을 새로 적습니다.
 
@@ -41,7 +41,7 @@
 ## English
 
 **My Little Library Privacy Policy**
-Effective: January 1, 2027 · Contact: mylittlelibrary.support@gmail.com
+Effective: January 1, 2027 · Contact: support@matstudio.dev
 
 **We don't collect your data.** There is no account. Your books, quotes, diary, photos and usage never reach us. The app does show Google ads in the Library and My Corner, and Google receives the information needed to serve them.
 
@@ -61,11 +61,11 @@ Effective: January 1, 2027 · Contact: mylittlelibrary.support@gmail.com
 
 **Retention and sharing.** We hold no personal data, so there is nothing for us to retain. Information needed for ads goes from the app directly to Google LLC in the United States and is kept under Google's policies. Open Library is based in the United States, so the ISBN and your IP address may be sent there. You can type in book details yourself instead, and no ISBN is sent.
 
-**If you contact us.** We use your email address and message only to reply, and delete them within 1 year after your question is resolved.
+**If you contact us.** Email you send us is forwarded by ImprovMX, an email forwarding service, to our Gmail inbox. We use your email address and message only to reply, and delete them within 1 year after your question is resolved.
 
 **Children.** We do not ask for age and do not collect personal data from anyone, including children. We only request ads rated for general audiences.
 
-**Your rights.** For any privacy question or request, contact My Little Library Privacy at mylittlelibrary.support@gmail.com.
+**Your rights.** For any privacy question or request, contact My Little Library Privacy at support@matstudio.dev.
 
 **Changes** will be posted here with a new effective date.
 

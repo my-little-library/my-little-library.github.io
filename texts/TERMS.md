@@ -3,7 +3,7 @@
 ## 한국어
 
 **My Little Library 이용약관**
-시행일: 2027년 1월 1일 · 문의: mylittlelibrary.support@gmail.com
+시행일: 2027년 1월 1일 · 문의: support@matstudio.dev
 
 **1. 이 약관에 대하여.** 이 약관은 App Store에 이 앱의 판매자로 표시된 개발자(이하 "만든 이")가 제공하는 아이폰 앱 My Little Library(이하 "앱")를 쓰는 조건을 정합니다. 여기에서 정하지 않은 것은 Apple의 표준 최종 사용자 사용권 계약과 대한민국 법령을 따릅니다. 두 글이 다르면 Apple과의 관계에서는 Apple의 계약이 먼저입니다.
 
@@ -34,7 +34,7 @@
 ## English
 
 **My Little Library Terms of Use**
-Effective: January 1, 2027 · Contact: mylittlelibrary.support@gmail.com
+Effective: January 1, 2027 · Contact: support@matstudio.dev
 
 **1. About these terms.** These terms cover your use of My Little Library (the "app"), an iPhone app provided by the developer shown as its seller on the App Store (the "developer"). Anything not covered here follows Apple's Standard End User License Agreement and the laws of the Republic of Korea. If the two differ, Apple's agreement prevails in matters involving Apple.
 
