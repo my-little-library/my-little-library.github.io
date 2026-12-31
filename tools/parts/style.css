@@ -1,5 +1,5 @@
 /* 색은 docs/IDENTITY.md와 앱의 시각별 볕에서 가져왔다 */
-:root{--wall:#bcc5ce;--light:#fbf5e6;--ink:#1e252c;--lean:8deg;--leaf:.2;--glow:.95;--button:#1e252c;--on-button:#fff}
+:root{--wall:#ccd6df;--light:#fff8ea;--ink:#1e252c;--lean:8deg;--leaf:.2;--glow:.9;--button:#1e252c;--on-button:#fff}
 [data-time=morning]{--wall:#adb6d0;--light:#e8dcc0;--lean:-26deg;--leaf:.2}
 [data-time=evening]{--wall:#a792a1;--light:#e3b078;--lean:30deg;--leaf:.16;--glow:.9}
 [data-time=night]{--wall:#34323c;--light:#8a6647;--ink:#f3e8d6;--lean:-30deg;--leaf:.14;--glow:.24;--button:#f3e8d6;--on-button:#1e252c}
@@ -10,9 +10,9 @@ body{margin:0;background:var(--wall);color:var(--ink);font:18px/1.7 -apple-syste
 a{color:inherit;text-underline-offset:.25em;text-decoration-thickness:1px}
 :focus-visible{outline:2px solid currentColor;outline-offset:4px}
 
-/* 창으로 드는 볕. 글을 읽어 내려가도 방은 그대로 있다 */
+/* 창으로 드는 볕. 글을 읽어 내려가도 방은 그대로 있다. 창이 화면을 다 덮으면 방이 크림색으로 보이므로 푸른 벽을 남긴다 */
 .room{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
-.window{position:absolute;left:50%;top:-14%;width:max(68vw,560px);height:125%;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(3,1fr);gap:26px;transform:translateX(-38%) skewX(var(--lean)) rotate(-3deg);filter:blur(7px);opacity:var(--glow);transition:transform 1.6s cubic-bezier(.3,.1,.2,1),opacity 1.2s}
+.window{position:absolute;right:4%;top:-14%;width:44vw;height:125%;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(3,1fr);gap:26px;transform:skewX(var(--lean)) rotate(-3deg);filter:blur(7px);opacity:var(--glow);transition:transform 1.6s cubic-bezier(.3,.1,.2,1),opacity 1.2s}
 .window i{background:var(--light);transition:background 1.2s}
 /* 밤에는 햇빛 대신 무드등이 한곳에서 번진다 */
 .room::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 46% 58% at 72% 52%,#d79a62,transparent);opacity:0;transition:opacity 1.2s}
@@ -86,7 +86,7 @@ footer nav a:hover{text-decoration:underline}
   .scene{padding:52px 0}
   .scene .words{order:-1}
   .scene.turned>:first-child{order:0}
-  .window{transform:translateX(-46%) skewX(calc(var(--lean)*.6)) rotate(-3deg)}
+  .window{right:-14%;width:72vw;gap:20px;filter:blur(13px);opacity:calc(var(--glow)*.8);transform:skewX(calc(var(--lean)*.45)) rotate(-3deg)}
   .last{padding:70px 0 90px}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
