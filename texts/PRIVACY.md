@@ -28,7 +28,7 @@
 
 **보관 기간과 제3자 제공.** 만든 이가 가진 개인정보가 없으므로 따로 보관하는 정보가 없습니다. 광고에 필요한 정보는 미국의 Google LLC가 앱에서 직접 받으며, 보관 기간은 Google의 방침을 따릅니다. Open Library는 미국에 있는 서비스라 책 번호와 접속 정보(IP 주소)가 미국으로 전해질 수 있습니다. 원하지 않으면 책 정보를 직접 적어 넣을 수 있고, 그때는 책 번호를 보내지 않습니다.
 
-**문의를 보내면.** 이메일로 문의하면 답하는 데 필요한 이메일 주소와 적어 주신 내용만 쓰고, 문의가 끝난 뒤 1년 안에 지웁니다.
+**문의를 보내면.** 문의 메일은 메일 전달 서비스(ImprovMX)를 거쳐 Gmail로 받습니다. 이메일로 문의하면 답하는 데 필요한 이메일 주소와 적어 주신 내용만 쓰고, 문의가 끝난 뒤 1년 안에 지웁니다.
 
 **어린이.** 나이를 묻지 않으며, 만든 이는 어린이의 정보를 포함해 누구의 개인정보도 모으지 않습니다. 광고는 모든 나이가 볼 수 있는 등급으로만 요청합니다.
 
@@ -61,7 +61,7 @@ Effective: January 1, 2027 · Contact: support@matstudio.dev
 
 **Retention and sharing.** We hold no personal data, so there is nothing for us to retain. Information needed for ads goes from the app directly to Google LLC in the United States and is kept under Google's policies. Open Library is based in the United States, so the ISBN and your IP address may be sent there. You can type in book details yourself instead, and no ISBN is sent.
 
-**If you contact us.** We use your email address and message only to reply, and delete them within 1 year after your question is resolved.
+**If you contact us.** Email you send us is forwarded by ImprovMX, an email forwarding service, to our Gmail inbox. We use your email address and message only to reply, and delete them within 1 year after your question is resolved.
 
 **Children.** We do not ask for age and do not collect personal data from anyone, including children. We only request ads rated for general audiences.
 
