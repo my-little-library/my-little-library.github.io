@@ -12,10 +12,10 @@
 </p>
 
 <p align="center">
-  <a href="https://my-little-library.github.io">소개 페이지</a> ·
-  <a href="https://my-little-library.github.io/support.html">도움말</a> ·
-  <a href="https://my-little-library.github.io/privacy.html">개인정보 처리방침</a> ·
-  <a href="https://my-little-library.github.io/terms.html">이용약관</a>
+  <a href="https://mll.matstudio.dev">소개 페이지</a> ·
+  <a href="https://mll.matstudio.dev/support.html">도움말</a> ·
+  <a href="https://mll.matstudio.dev/privacy.html">개인정보 처리방침</a> ·
+  <a href="https://mll.matstudio.dev/terms.html">이용약관</a>
 </p>
 
 <p align="center">

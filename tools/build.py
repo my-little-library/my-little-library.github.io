@@ -9,7 +9,7 @@ root = pathlib.Path(__file__).resolve().parent.parent
 texts, parts, site = root / "texts", root / "tools" / "parts", root
 (site / "en").mkdir(parents=True, exist_ok=True)
 
-BASE = "https://my-little-library.github.io"
+BASE = "https://mll.matstudio.dev"
 # 앱이 공개되면 https://apps.apple.com/app/id0000000000 꼴의 주소를 넣는다. 내려받기 자리가 모두 링크로 바뀐다.
 APP_STORE = ""
 
