@@ -3,7 +3,7 @@
 ## 한국어
 
 **My Little Library 도움말과 문의**
-문의: mylittlelibrary.support@gmail.com · 만든 이: 이세민
+문의: mylittlelibrary.support@gmail.com
 
 궁금한 점이나 불편한 점, 있었으면 하는 기능을 이메일로 알려 주세요. 아이폰 기종과 iOS 버전, 앱 버전(설정의 앱 정보)을 함께 적어 주시면 더 빨리 살펴볼 수 있습니다.
 
@@ -21,10 +21,20 @@
 
 **알림을 끄려면.** 앱의 설정에서 알림을 종류마다 끌 수 있습니다.
 
+**위젯을 놓으려면.** 홈 화면의 빈 곳을 길게 누르고 `편집` → `위젯 추가`에서 이 앱을 찾아 고르세요. 담아 둔 구절이 보입니다. 놓은 위젯을 길게 눌러 `위젯 편집`을 고르면 가장 최근 구절과 날마다 다른 구절 가운데 고를 수 있습니다.
+
+**창밖에 비와 눈을 보려면.** 설정의 `창가 풍경`에서 `날씨를 볼 도시`를 고르세요. 그 도시에 비나 눈이 올 때 창에 비칩니다. `자동`을 끄면 시간과 날씨, 계절을 직접 고를 수 있습니다.
+
+**소리를 끄거나 줄이려면.** 설정의 `소리`에서 `효과음`과 `창가의 소리`를 따로 끄고, 창가의 소리는 크기도 바꿀 수 있습니다. 창가의 소리는 다른 음악을 듣는 중이거나 무음 모드일 때는 나지 않습니다. 이어폰을 쓰면 무음 모드에서도 들립니다.
+
+**카메라가 열리지 않으면.** 아이폰의 설정 → 앱에서 이 앱을 찾아 카메라를 켜 주세요. 카메라 없이도 책과 구절을 직접 적을 수 있습니다.
+
+**광고와 추적.** 앱은 광고로 운영되어 서재와 내 자리에 Google의 광고가 나옵니다. 책과 구절, 일기는 광고에 넘기지 않습니다. 추적 허락은 아이폰의 설정 → 개인정보 보호 및 보안 → 추적에서 바꿀 수 있고, 허락하지 않아도 모든 기능을 쓸 수 있습니다.
+
 ## English
 
 **My Little Library Help & Support**
-Contact: mylittlelibrary.support@gmail.com · Developer: Semin Lee
+Contact: mylittlelibrary.support@gmail.com
 
 Questions, problems and ideas are all welcome by email. It helps if you include your iPhone model, iOS version and app version (Settings, then About).
 
@@ -41,3 +51,13 @@ Questions, problems and ideas are all welcome by email. It helps if you include 
 **When a new version is out.** A line appears at the top of My Corner and in Settings. We recommend making a backup in Settings before you update.
 
 **Turning off reminders.** Each kind can be turned off in the app's Settings.
+
+**Adding the widget.** Touch and hold an empty area of the Home Screen, tap Edit, then Add Widget, and choose this app. It shows a passage you saved. Touch and hold the widget and tap Edit Widget to choose between your most recent passage and a new one each day.
+
+**Seeing rain and snow at the window.** In Settings, open Window view and choose a Weather location. When it rains or snows there, you will see it in the window. Turn off Automatic to choose the time, weather and season yourself.
+
+**Turning sounds off or down.** In Settings, Sound effects and Sounds by the window can be turned off separately, and the window sounds have their own volume. Window sounds stay silent while other audio is playing or your iPhone is muted. With headphones, you will hear them even when it is muted.
+
+**If the camera doesn't open.** In iPhone Settings, go to Apps, find this app and turn on Camera. You can also type in books and passages without the camera.
+
+**Ads and tracking.** The app is supported by Google ads in the Library and My Corner. Your books, passages and diary are never passed to them. You can change your tracking choice in iPhone Settings → Privacy & Security → Tracking. Every feature works the same if you don't allow it.

@@ -3,7 +3,7 @@
 ## 한국어
 
 **My Little Library 개인정보 처리방침**
-시행일: 2027년 1월 1일 · 만든 이: 이세민 · 문의: mylittlelibrary.support@gmail.com
+시행일: 2027년 1월 1일 · 문의: mylittlelibrary.support@gmail.com
 
 **모으지 않아요.** My Little Library는 회원가입이 없고, 만든 이는 책, 구절, 일기, 사진, 이용 기록을 모으거나 받아 보지 않습니다. 다만 서재와 내 자리에 Google의 광고가 있어, 광고를 보여 주는 데 필요한 정보를 Google이 받습니다.
 
@@ -32,16 +32,16 @@
 
 **어린이.** 나이를 묻지 않으며, 만든 이는 어린이의 정보를 포함해 누구의 개인정보도 모으지 않습니다. 광고는 모든 나이가 볼 수 있는 등급으로만 요청합니다.
 
-**권리와 책임자.** 개인정보에 관해 알고 싶은 것, 고치거나 지우고 싶은 것이 있으면 연락해 주세요. 개인정보 보호책임자: 이세민, mylittlelibrary.support@gmail.com. 다툼이 있으면 개인정보침해신고센터(국번 없이 118, privacy.kisa.or.kr)나 개인정보분쟁조정위원회(1833-6972, kopico.go.kr)에 도움을 구할 수 있습니다.
+**권리와 책임자.** 개인정보에 관해 알고 싶은 것, 고치거나 지우고 싶은 것이 있으면 연락해 주세요. 개인정보 보호와 문의를 맡는 곳: My Little Library 개인정보 담당, mylittlelibrary.support@gmail.com. 다툼이 있으면 개인정보침해신고센터(국번 없이 118, privacy.kisa.or.kr)나 개인정보분쟁조정위원회(1833-6972, kopico.go.kr)에 도움을 구할 수 있습니다.
 
 **바뀌는 것이 있으면** 이 글을 고치고 시행일을 새로 적습니다.
 
-© 2027 이세민
+© 2027 My Little Library
 
 ## English
 
 **My Little Library Privacy Policy**
-Effective: January 1, 2027 · Developer: Semin Lee · Contact: mylittlelibrary.support@gmail.com
+Effective: January 1, 2027 · Contact: mylittlelibrary.support@gmail.com
 
 **We don't collect your data.** There is no account. Your books, quotes, diary, photos and usage never reach us. The app does show Google ads in the Library and My Corner, and Google receives the information needed to serve them.
 
@@ -65,8 +65,8 @@ Effective: January 1, 2027 · Developer: Semin Lee · Contact: mylittlelibrary.s
 
 **Children.** We do not ask for age and do not collect personal data from anyone, including children. We only request ads rated for general audiences.
 
-**Your rights.** For any privacy question or request, contact Semin Lee at mylittlelibrary.support@gmail.com.
+**Your rights.** For any privacy question or request, contact My Little Library Privacy at mylittlelibrary.support@gmail.com.
 
 **Changes** will be posted here with a new effective date.
 
-© 2027 Semin Lee
+© 2027 My Little Library

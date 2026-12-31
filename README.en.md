@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <img src="media/film-en.gif" width="280" alt="The app in use: opening a book, then looking around the library, diary and collection">
+  <img src="media/film-en.gif" width="280" alt="The app in use: opening a book, then looking around the library, diary and My Corner">
 </p>
 
 > **Coming soon to the App Store.** We're getting ready for launch.
@@ -58,4 +58,4 @@ Take a few days off and nothing scolds you. Your book is right where you left it
 
 ## Copyright
 
-© 2027 Semin Lee. All rights reserved. This repository holds the website only, not the app's code.
+© 2027 My Little Library. All rights reserved. This repository holds the website only, not the app's code.
